@@ -1,6 +1,6 @@
 # Buổi 1: Làm việc với AI — workshop 1 giờ
 
-Tài liệu cho buổi học 1 giờ (36 slide) dành cho người không rành kỹ thuật, dùng ChatGPT hoặc Gemini bản miễn phí.
+Tài liệu cho buổi học 1 giờ (37 slide) dành cho người không rành kỹ thuật, dùng ChatGPT hoặc Gemini bản miễn phí.
 
 Mục tiêu của khoá: có tư duy làm việc với AI (tư duy phản biện: không tin ngay, luôn kiểm tra).
 
@@ -19,7 +19,7 @@ Học xong, mỗi người biết:
 |---|---|---|
 | Bộ slide | [index.html](index.html) | Nút ◀ ▶ hoặc phím mũi tên · F: toàn màn hình · Ctrl + P: lưu PDF |
 | Máy trung gian Gemini | [proxy/HUONG-DAN.md](../proxy/HUONG-DAN.md) | Cho nút "Gửi cho Gemini" hỏi Gemini ngay trên trang, key không lộ |
-| File mẫu cho phần 6 | [tai-lieu-mau/](tai-lieu-mau/) | 3 file để bỏ vào Drive |
+| File mẫu cho phần 6 | [sample_docs/](sample_docs/) | 3 file để bỏ vào Drive |
 | Dàn ý cho người dẫn | [outline/](outline/) | Lời giải thích, ví dụ, bài thực hành từng phần |
 
 Cách mở trên máy (Windows): tải repo về (nút **Code → Download ZIP**), giải nén, bấm đúp `index.html`. Không cần cài gì, không cần mạng. Nút "Gửi cho Gemini" chỉ chạy trên trang `danhbuidcn.github.io` (cần mạng); mở từ máy thì dùng nút "Chép" rồi dán sang ChatGPT, Gemini.
@@ -29,14 +29,14 @@ Cách mở trên máy (Windows): tải repo về (nút **Code → Download ZIP**
 | # | Phần | Slide | Phút |
 |---|---|---|---|
 | 0 | Mở đầu (bản đồ 8 phần) | 1–3 | 3 |
-| 1 | Tư duy phản biện (định nghĩa + link video, 3 cấp độ, cái tôi phi lý) | 4–7 | 4 |
-| 2 | AI là gì | 8–11 | 6 |
-| 3 | Bản đồ AI (4 cái tên) | 12–13 | 3 |
-| 4 | 5 nguyên tắc (mỗi cái 1 slide + ví dụ) | 14–21 | 8 |
-| 5 | Cách giao việc (C-T-R, 4 năng lực) | 22–24 | 6 |
-| 6 | Dùng Gemini miễn phí (làm thật: Drive → sổ ghi chú → Instructions → gửi thư cho 3 người) | 25–31 | 10 |
-| 7 | Tổng kết (1 slide, mục lục bấm được) | 32 | 2 |
-| 8 | Bài tập cuối | 33–36 | 11 |
+| 1 | Tư duy phản biện (định nghĩa + link video, 3 cấp độ, tại sao, cái tôi phi lý) | 4–8 | 4 |
+| 2 | AI là gì | 9–12 | 6 |
+| 3 | Bản đồ AI (4 cái tên) | 13–14 | 3 |
+| 4 | 5 nguyên tắc (mỗi cái 1 slide + ví dụ) | 15–22 | 8 |
+| 5 | Cách giao việc (C-T-R, 4 năng lực) | 23–25 | 6 |
+| 6 | Dùng Gemini miễn phí (làm thật: Drive → sổ ghi chú → Instructions → gửi thư cho 3 người) | 26–32 | 10 |
+| 7 | Tổng kết (1 slide, mục lục bấm được) | 33 | 2 |
+| 8 | Bài tập cuối | 34–37 | 11 |
 
 Số phút chỉ ghi ở đây và trong `outline/`, không ghi trên slide.
 

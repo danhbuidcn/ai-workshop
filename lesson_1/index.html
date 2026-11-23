@@ -328,7 +328,6 @@
   .toc.sum ul.dot > li { font-size: 15px; margin: 0 0 4px; break-inside: avoid; }
   .pp .act { border: 0; border-left: 10px solid var(--pp-green); box-shadow: 0 6px 0 #f0e4cc; margin-top: 14px; }
   .pp .pill { background: #fff; border-color: var(--pp-green); color: var(--pp-ink); }
-  /* Link video ở slide "Phản biện khác Tư duy phản biện" */
   .pp .vid { text-align: center; margin: 14px 0 0; font-size: 19px; }
   .pp .vid a { color: #a63a24; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
   /* Slide chỉ có chữ (phần 1, "AI là gì?"): 2 thẻ định nghĩa, danh sách 5 câu, ô định nghĩa */
@@ -340,6 +339,10 @@
   .pp .defs.lv3 .card p { font-size: 20px; margin: 8px 0; }
   .pp .lvn { display: inline-block; font: 700 21px var(--serif); color: #fff; background: var(--pp-green); border-radius: 999px; padding: 4px 16px; margin-bottom: 6px; }
   .pp .lv3 .card.good .lvn { background: var(--pp-coral); color: #23283b; }
+  .pp .vdbtn { margin-top: 10px; font-weight: 700; font-size: 16px; font-family: inherit; color: var(--pp-green); background: #fff; border: 2px dashed var(--pp-green); border-radius: 999px; padding: 6px 16px; cursor: pointer; }
+  .pp .vdbtn:hover { border-color: var(--pp-coral); color: var(--pp-coral); }
+  .pp .vd { display: none; font-size: 17px; border-top: 2px dashed #eadfc8; padding-top: 8px; margin-top: 10px; }
+  .pp .vd.on, body.pmode .vd { display: block; } body.pmode .vdbtn { display: none; }
   .pp .notx { margin-top: 16px; padding: 12px 24px; }
   .pp .notx b.t { font: 700 23px var(--serif); color: #b91c1c; }
   .pp .notx p { display: inline-block; font-size: 19px; margin: 2px 32px 0 0; }
@@ -445,7 +448,7 @@
   <span class="tag">MỞ ĐẦU</span>
   <h2>Bản đồ buổi học</h2>
   <div class="toc">
-    <div class="it"><span class="num">01</span><div><b>🧐 Tư duy phản biện</b><span class="d">Phản biện khác tư duy phản biện</span></div></div>
+    <div class="it"><span class="num">01</span><div><b>🧐 Tư duy phản biện</b><span class="d">Phản biện là gì ?</span></div></div>
     <div class="it"><span class="num">05</span><div><b>✍️ Cách giao việc</b><span class="d">Công thức C-T-R, khung 4D</span></div></div>
     <div class="it"><span class="num">02</span><div><b>🧠 AI là gì</b><span class="d">Máy đoán chữ, vì sao có lúc sai</span></div></div>
     <div class="it"><span class="num">06</span><div><b>📁 Dùng Gemini miễn phí</b><span class="d">Tài liệu, Gem, Canvas, Deep Research</span></div></div>
@@ -471,26 +474,25 @@
 
 <section id="s1-phanbien" class="slide pp" data-s="1">
   <span class="tag">1 · TƯ DUY PHẢN BIỆN</span>
-  <h2>Phản biện khác Tư duy phản biện</h2>
+  <h2>Phản biện là gì ?</h2>
   <div class="grid g2 defs">
     <div class="card">
       <b class="t">🗣️ Phản biện</b>
-      <p class="eg" style="border:0;padding:0;margin:0 0 6px"><b>Phản</b>: ngược lại, đáp lại · <b>Biện</b>: biện luận, lập luận</p>
-      <p>Dùng lý lẽ và bằng chứng để đối chiếu, phân tích, đánh giá một vấn đề một cách logic, khách quan.</p>
-      <p><b>Đối tượng:</b> <span class="key">người khác</span>.</p>
+      <ul class="dot">
+        <li><b>Phản</b>: ngược lại, chống lại, đáp lại</li>
+        <li><b>Biện</b>: biện luận, lập luận</li>
+        <li>Phản biện là lập luận phản đối một vấn đề, quan điểm.</li>
+        <li><b>Đối tượng</b> là <span class="key">người khác</span></li>
+      </ul>
     </div>
     <div class="card">
       <b class="t">🪞 Tư duy phản biện</b>
-      <p>Tự <b>nhìn nhận, phán đoán, đánh giá</b> suy nghĩ của mình.</p>
-      <p><b>Đối tượng:</b> <span class="key">chính mình</span>.</p>
+      <ul class="dot">
+        <li>Tự nhìn nhận và đánh giá lại quan điểm, tư duy, lập luận của chính mình</li>
+        <li><b>Đối tượng</b>: là <span class="key">chính mình</span></li>
+      </ul>
     </div>
   </div>
-  <div class="card bad notx">
-    <b class="t">❌ Tư duy phản biện không phải là</b>
-    <p>Mù quáng đặt câu hỏi về mọi thứ.</p>
-    <p>Đi phản biện người khác.</p>
-  </div>
-  <div class="chot">Phản biện: soi <em>người khác</em>. Tư duy phản biện: soi <em>chính mình</em>.</div>
   <p class="vid"><a href="https://www.youtube.com/watch?v=sGTkYMrWX6U" target="_blank" rel="noopener noreferrer">🎬 Video gợi ý: xem thêm về tư duy phản biện trên YouTube ↗</a></p>
 </section>
 
@@ -511,6 +513,27 @@
   <div class="chot">Tư duy phản biện = <em>cấp 3</em>, cấp tư duy chất lượng cao nhất.</div>
 </section>
 
+<section id="s1-taisao" class="slide pp" data-s="1">
+  <span class="tag">1 · TƯ DUY PHẢN BIỆN</span>
+  <h2>Tại sao phải phát triển tư duy phản biện ?</h2>
+  <div class="grid g2 defs">
+    <div class="card">
+      <b class="t">🌍 Mục tiêu ngoại tại</b>
+      <ul class="dot">
+        <li>Giúp bạn vượt ra khỏi cách suy nghĩ theo khuôn mẫu</li>
+        <li>Hướng đến cái mới</li>
+        <li>Kích thích sáng tạo</li>
+      </ul>
+    </div>
+    <div class="card good">
+      <b class="t">🧠 Mục tiêu nội tại</b>
+      <ul class="dot">
+        <li>Vượt qua <span class="key">"cái tôi phi lý"</span> trong tư duy</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section id="s1-caitoi" class="slide pp" data-s="1">
   <span class="tag">1 · TƯ DUY PHẢN BIỆN</span>
   <h2>Mục tiêu: vượt qua "cái tôi phi lý"</h2>
@@ -518,12 +541,14 @@
     <div class="card">
       <b class="t">🙋 Lấy mình làm trung tâm</b>
       <p>"Đúng vì đó là ý của mình."</p>
-      <p class="eg"><b>Với AI:</b> tin ngay vì câu trả lời hợp ý mình.</p>
+      <button type="button" class="vdbtn">👆 Bấm xem ví dụ</button>
+      <p class="vd"><b>Ví dụ:</b> bị góp ý bài làm còn sai, mình cho là người ta soi mói và chỉ nghe lời khen.</p>
     </div>
     <div class="card">
       <b class="t">👥 Lấy xã hội làm trung tâm</b>
       <p>"Đúng vì ai cũng nghĩ vậy."</p>
-      <p class="eg"><b>Với AI:</b> tin ngay vì ai cũng dùng AI.</p>
+      <button type="button" class="vdbtn">👆 Bấm xem ví dụ</button>
+      <p class="vd"><b>Ví dụ:</b> hủ tục tảo hôn: con gái mới 15–16 tuổi đã bị gả chồng, vì "cả làng đều làm vậy từ xưa".</p>
     </div>
   </div>
   <div class="chot">Tin vì <em>có bằng chứng</em>, không phải vì hợp ý mình hay hợp ý số đông.</div>
@@ -545,21 +570,32 @@
 <section id="s2-ai" class="slide pp" data-s="2">
   <span class="tag">2 · AI LÀ GÌ</span>
   <h2 style="margin-bottom:12px">🧠 AI là gì?</h2>
-  <p class="ai-def"><b>AI (trí tuệ nhân tạo)</b> là phần mềm <b>tự học từ rất nhiều ví dụ</b>, thay vì được người viết sẵn từng quy tắc.</p>
-  <p class="ai-sub">ChatGPT, Gemini học và trả lời thế nào?</p>
-  <div class="flow ai-flow">
-    <div class="st"><span class="ic">📚</span>Đọc hàng tỉ trang chữ<br>(sách, báo, web)</div><span class="to">➜</span>
-    <div class="st"><span class="ic">🧠</span>Nhớ <b>chữ nào hay đi sau chữ nào</b></div><span class="to">➜</span>
-    <div class="st goal"><span class="ic">✍️</span>Bạn hỏi: nó <b>đoán từng chữ</b> để viết câu trả lời</div>
+  <div class="grid g2 defs">
+    <div class="card">
+      <b class="t">🤖 AI (trí tuệ nhân tạo)</b>
+      <p>Chương trình máy tính biết <b>tự học</b>. Cho nó xem thật nhiều ảnh mèo, nó tự nhận ra mèo. Không ai phải dạy từng điều.</p>
+    </div>
+    <div class="card">
+      <b class="t">📖 LLM (mô hình ngôn ngữ lớn)</b>
+      <p>AI đã <b>đọc hàng tỉ trang chữ</b>, nên rất giỏi <b>đoán chữ tiếp theo</b>. Như trò điền chữ: "Con mèo đang ăn ___" → "cá".</p>
+    </div>
+    <div class="card">
+      <b class="t">🧩 Model (mô hình)</b>
+      <p>Là <b>"bộ não"</b> của AI sau khi học xong. Mỗi hãng có bộ não riêng, ví dụ: GPT, Gemini, Claude.</p>
+    </div>
+    <div class="card">
+      <b class="t">🛠️ Agent (tác nhân)</b>
+      <p>AI không chỉ nói mà còn <b>tự làm việc</b>. Như nhờ bạn "đặt lịch họp": bạn ấy tự mở lịch, tìm giờ trống rồi đặt luôn.</p>
+    </div>
   </div>
-  <p class="ai-how">Nó <b>không tra cứu sự thật</b>. Nó viết ra câu <b>nghe hợp lý nhất</b>.</p>
   <div class="chot">AI <em>bắt chước rất giỏi</em>, nhưng không biết mình đúng hay sai.</div>
 </section>
 
 <section id="s2-sai" class="slide pp" data-s="2">
   <span class="tag">2 · AI LÀ GÌ</span>
   <h2>Vì đoán, nên có thể sai</h2>
-  <p class="ai-how" style="margin:0 0 18px">AI viết câu <b>nghe hợp lý nhất</b>, không chắc là câu <b>đúng nhất</b>.</p>
+  <p class="ai-how" style="margin:0 0 12px">AI viết câu <b>nghe hợp lý nhất</b>, không chắc là câu <b>đúng nhất</b>.</p>
+  <p class="ai-def" style="margin:0 0 18px"><b>Hallucination (ảo giác)</b>: AI <b>bịa ra điều không có thật</b> mà vẫn nói rất tự tin. Như bạn học sinh quên bài nhưng vẫn trả lời chắc nịch cho khỏi bị điểm kém. Ví dụ: bạn nhờ "cho mình 3 bài báo nói về tư duy phản biện", AI đưa đủ tên bài, tên tác giả, năm xuất bản nghe rất thật, nhưng bạn tìm trên mạng thì <b>không có bài nào</b>.</p>
   <div class="grid g2 defs">
     <div class="card bad"><b class="t">❌ Không nên</b><p>"AI viết vậy chắc đúng, gửi luôn."</p></div>
     <div class="card good"><b class="t">✅ Nên</b><p>"AI viết vậy dựa vào đâu? Kiểm tra lại rồi mới gửi."</p></div>
@@ -875,7 +911,7 @@ Thiếu thông tin thì hỏi lại, không tự bịa.</div>
     <div class="rt six"><a class="rg" data-go="6" href="#"><span class="num">06</span><span class="tt">Gemini miễn phí</span></a><span class="rd"><a data-to="s6-b2" href="#">Dùng Google Drive + Gemini để có kho kiến thức riêng cho AI</a></span><span class="rd"><a data-to="s6-b4" href="#">Dùng Gemini để soạn thư cho 3 học viên, đọc kỹ rồi mới bấm Gửi</a></span></div>
   </div>
   <div class="rpanel">
-    <ul class="dot rp on" data-k="1"><li><a data-to="s1-phanbien" href="#">Phản biện khác Tư duy phản biện</a></li><li><a data-to="s1-capdo" href="#">3 cấp độ tư duy: Không có nội quan, Nội quan có chọn lọc, Ngoại hoá nội quan</a></li><li><a data-to="s1-caitoi" href="#">Mục tiêu: vượt qua "cái tôi phi lý"</a></li></ul>
+    <ul class="dot rp on" data-k="1"><li><a data-to="s1-phanbien" href="#">Phản biện là gì ?</a></li><li><a data-to="s1-capdo" href="#">3 cấp độ tư duy: Không có nội quan, Nội quan có chọn lọc, Ngoại hoá nội quan</a></li><li><a data-to="s1-taisao" href="#">Tại sao phải phát triển tư duy phản biện ?</a></li><li><a data-to="s1-caitoi" href="#">Mục tiêu: vượt qua "cái tôi phi lý"</a></li></ul>
     <ul class="dot rp" data-k="2"><li><a data-to="s2-ai" href="#">AI là gì: tự học từ ví dụ, đoán từng chữ tiếp theo</a></li><li><a data-to="s2-sai" href="#">Vì đoán, nên có thể sai</a></li><li><a data-to="s2-2loai" href="#">2 loại AI: AI dự đoán, AI tạo nội dung</a></li></ul>
     <ul class="dot rp" data-k="3"><li><a data-to="s3-bando" href="#">4 cái tên hay gặp: ChatGPT, Gemini, Claude, Perplexity</a></li></ul>
     <ul class="dot rp" data-k="4"><li><a data-to="s4-ngon" href="#">5 nguyên tắc = 5 ngón tay</a></li><li><a data-to="s4-1" href="#">Claude bring intelligence. You bring context and expertise.</a></li><li><a data-to="s4-2" href="#">First response is a starting point, not a final answer.</a></li><li><a data-to="s4-3" href="#">Projects store knowledge. Skills perform tasks.</a></li><li><a data-to="s4-4" href="#">Delegate what's repeatable. Keep what needs judgment.</a></li><li><a data-to="s4-5" href="#">Test before you trust. Trust but keep verifying.</a></li><li><a data-to="s4-vidu" href="#">Ví dụ: cùng 1 việc, 2 cách hỏi</a></li></ul>
@@ -1029,6 +1065,14 @@ Thiếu thông tin thì hỏi lại, không tự bịa.</div>
     var s = slides[cur];
     more.style.display = s.scrollHeight - s.clientHeight - s.scrollTop > 8 ? 'block' : 'none';
   }, 400);
+
+  // Nút "Bấm xem ví dụ": hiện/ẩn ví dụ trong thẻ
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.vdbtn');
+    if (!b) return;
+    var v = b.nextElementSibling, on = v.classList.toggle('on');
+    b.textContent = on ? '👇 Ẩn ví dụ' : '👆 Bấm xem ví dụ';
+  });
 
   // In PDF: mở hết ô bấm để mở; slide dài thì thu nhỏ cho vừa 1 trang (giữ 36 trang)
   window.addEventListener('beforeprint', function () {

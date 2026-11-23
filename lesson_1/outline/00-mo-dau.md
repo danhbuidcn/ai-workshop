@@ -1,6 +1,6 @@
 # 0. Mở đầu (3 phút)
 
-Slide 1–3. Buổi học 1 giờ, 36 slide. Slide không ghi số phút, không ghi "lớp 5": số phút và lời nói chỉ ở `outline/`.
+Slide 1–3. Buổi học 1 giờ, 37 slide. Slide không ghi số phút, không ghi "lớp 5": số phút và lời nói chỉ ở `outline/`.
 
 ## Mục tiêu
 Mục tiêu của khoá: cho học viên tư duy làm việc với AI (tư duy phản biện: không tin ngay, luôn kiểm tra). Học viên biết hôm nay học gì, học xong làm được gì.
@@ -10,7 +10,7 @@ Mục tiêu của khoá: cho học viên tư duy làm việc với AI (tư duy p
 - Câu chốt: mục tiêu là tư duy phản biện khi làm việc với AI.
 
 ## Slide 3: Bản đồ buổi học
-- Mỗi phần mở đầu bằng 1 slide chuyển phần có số 01–08 khớp bản đồ này (slide 4, 8, 12, 14, 22, 25, 33); phần 07 mở bằng slide tổng kết.
+- Mỗi phần mở đầu bằng 1 slide chuyển phần có số 01–08 khớp bản đồ này (slide 4, 9, 13, 15, 23, 26, 34); phần 07 mở bằng slide tổng kết.
 - Tư duy phản biện + kỹ năng mềm đi xuyên bài: nguyên tắc 5, slide "4 năng lực", bài tập cuối, tổng kết, chia sẻ nhóm.
 
 ## Lời nói (lớp 5)
@@ -41,11 +41,11 @@ Mục tiêu của khoá: cho học viên tư duy làm việc với AI (tư duy p
 | Phần | Slide | Phút | Trong đó thực hành |
 |---|---|---|---|
 | 0. Mở đầu | 1–3 | 3 | – |
-| 1. Tư duy phản biện | 4–7 | 4 | – |
-| 2. AI là gì | 8–11 | 6 | – |
-| 3. Bản đồ AI | 12–13 | 3 | – |
-| 4. 5 nguyên tắc | 14–21 | 8 | – |
-| 5. Cách giao việc | 22–24 | 6 | – |
-| 6. Gemini miễn phí | 25–31 | 10 | 6 |
-| 7. Tổng kết | 32 | 2 | – |
-| 8. Bài tập cuối | 33–36 | 11 | 9 |
+| 1. Tư duy phản biện | 4–8 | 4 | – |
+| 2. AI là gì | 9–12 | 6 | – |
+| 3. Bản đồ AI | 13–14 | 3 | – |
+| 4. 5 nguyên tắc | 15–22 | 8 | – |
+| 5. Cách giao việc | 23–25 | 6 | – |
+| 6. Gemini miễn phí | 26–32 | 10 | 6 |
+| 7. Tổng kết | 33 | 2 | – |
+| 8. Bài tập cuối | 34–37 | 11 | 9 |
