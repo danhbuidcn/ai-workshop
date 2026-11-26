@@ -1,6 +1,6 @@
 # 8. Tổng kết (3 phút)
 
-Slide 40: 1 slide. Bên trái 7 ô (mục 01–07), bấm ô nào thì bên phải hiện các ý của mục đó; bấm vào ý thì nhảy tới slide tương ứng (người dẫn dùng để mở lại phần cần nhắc). Slide 41: cảm ơn.
+Slide 35: 1 slide. Bên trái 7 ô (mục 01–07), bấm ô nào thì bên phải hiện các ý của mục đó; bấm vào ý thì nhảy tới slide tương ứng (người dẫn dùng để mở lại phần cần nhắc). Slide 36: cảm ơn.
 
 ## Nhắc lại theo từng mục
 - 01 Tư duy phản biện: tin vì có bằng chứng, luôn kiểm tra kết quả của AI.

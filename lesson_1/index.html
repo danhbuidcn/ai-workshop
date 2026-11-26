@@ -416,7 +416,7 @@
   }
   .pp .hand { gap: 12px; } .pp .hand .finger { width: 228px; font-size: 20px; line-height: 1.3; padding: 18px 14px; } .pp .hand .finger b { font-size: 46px; }
   .pp .flow .st .n { font-size: 16px; font-weight: 500; color: #4b5563; margin-top: 4px; } .pp .flow .st { font-size: 19px; }
-  .pp #s4-tot p { font-size: 24px; margin: 12px 0; } .pp #s4-xau > p { font-size: 24px; } .pp #s5-khong .prompt.col, .pp #s5-co .prompt.col { font-size: 24px; padding-top: 48px; }
+  .pp #s4-xau .card p { font-size: 20px; margin: 8px 0; } .pp #s4-xau .card p.big { font-size: 24px; }
   /* Mục 7: sơ đồ 6 bước dọc */
   .flow6 { display: flex; flex-direction: column; align-items: center; gap: 0; }
   .flow6 .s6 { text-align: center; line-height: 1.15; }
@@ -706,18 +706,14 @@
 
 <section id="s4-xau" class="slide pp" data-s="4">
   <span class="tag">4 · PROMPT</span>
-  <h2>Ví dụ xấu: AI phải tự đoán</h2>
-  <div class="card bad"><b class="t">❌ Prompt xấu</b><p class="big sm">"Viết thông báo cho phụ huynh về buổi họp lớp."</p></div>
-  <p style="margin-top:16px"><b>AI không biết:</b> lớp nào? họp lúc nào, ở đâu? giọng thế nào? dài bao nhiêu?</p>
-</section>
-
-<section id="s4-tot" class="slide pp" data-s="4">
-  <span class="tag">4 · PROMPT</span>
-  <h2>Ví dụ tốt: đủ bối cảnh, việc rõ, quy tắc rõ</h2>
-  <div class="card good">
-    <p><span class="pp2"><b>Context:</b> Tôi là giáo viên chủ nhiệm lớp 7A, 35 học sinh. Họp phụ huynh cuối học kỳ 1, 19h thứ Sáu tuần này, phòng 204.</span></p>
-    <p><span class="pp3"><b>Task:</b> Viết thông báo mời phụ huynh đi họp.</span></p>
-    <p><span class="pp4"><b>Rules:</b> Dưới 60 chữ, giọng thân thiện, có giờ, ngày, phòng. Thiếu thông tin thì hỏi tôi trước.</span></p>
+  <h2>Ví dụ: prompt xấu và prompt tốt</h2>
+  <div class="grid g2 defs ex2">
+    <div class="card bad"><b class="t">❌ Prompt xấu</b><p class="big sm">"Viết thông báo cho phụ huynh về buổi họp lớp."</p><p class="muted">AI phải tự đoán: lớp nào? lúc nào? giọng thế nào?</p></div>
+    <div class="card good"><b class="t">✅ Prompt tốt</b>
+      <p><span class="pp2"><b>Context:</b> Tôi là GVCN lớp 7A. Họp phụ huynh 19h thứ Sáu, phòng 204.</span></p>
+      <p><span class="pp3"><b>Task:</b> Viết thông báo mời phụ huynh đi họp.</span></p>
+      <p><span class="pp4"><b>Rules:</b> Dưới 60 chữ, giọng thân thiện. Thiếu thông tin thì hỏi tôi.</span></p>
+    </div>
   </div>
 </section>
 
@@ -757,7 +753,8 @@
 
 <section id="s5-la" class="slide pp" data-s="5">
   <span class="tag">5 · CONTEXT</span>
-  <h2>Context (bối cảnh) là thông tin AI cần biết để làm đúng việc</h2>
+  <h2 style="margin-bottom:4px">Context</h2>
+  <p class="muted" style="font-size:20px;text-align:center;margin:0 0 14px">là thông tin AI cần biết để làm đúng việc</p>
   <div class="grid g3 defs">
     <div class="card"><span class="ic">📄</span><b class="t">Tài liệu</b><p>Thứ AI cần đọc.</p></div>
     <div class="card"><span class="ic">📝</span><b class="t">Chỉ dẫn cách làm</b><p>Cách bạn muốn AI làm việc.</p></div>
@@ -765,35 +762,11 @@
   </div>
 </section>
 
-<section id="s5-khong" class="slide pp" data-s="5">
-  <span class="tag">5 · CONTEXT</span>
-  <h2>Không có bối cảnh: AI dịch trơn, sai cách xưng hô</h2>
-  <div class="prompt col" data-ai="off">Dịch 本宫不会放过你 sang tiếng Việt.</div>
-  <div class="card bad" style="margin-top:18px"><b class="t">❌ AI dịch</b><p class="big sm">"Tôi sẽ không tha cho bạn."</p></div>
-</section>
-
-<section id="s5-co" class="slide pp" data-s="5">
-  <span class="tag">5 · CONTEXT</span>
-  <h2>Thêm bối cảnh: AI dịch đúng giọng</h2>
-  <div class="prompt col" data-ai="off">Dịch 本宫不会放过你 sang tiếng Việt.
-Bối cảnh: người nói là phi tần, nói với cung nữ, đang giận. Cảnh hoàng cung.</div>
-  <div class="card good" style="margin-top:18px"><b class="t">✅ AI dịch</b><p class="big sm">"Bản cung sẽ không tha cho ngươi!"</p></div>
-</section>
-
-<section id="s5-hoi" class="slide pp" data-s="5">
-  <span class="tag">5 · CONTEXT</span>
-  <h2>Câu hỏi cho cả lớp</h2>
-  <p class="big sm">Phi tần nói với Hoàng đế, có dùng "bản cung" không?</p>
-  <div style="text-align:center"><button type="button" class="vdbtn">👆 Bấm xem đáp án</button>
-  <p class="vd"><b>Không.</b> Nói với Hoàng đế, phi tần xưng "thần thiếp". Người nghe khác, cách xưng hô khác.</p></div>
-  <div class="chot">Cùng một câu, thêm bối cảnh thì <em>kết quả khác hẳn</em>.</div>
-</section>
-
 <!-- ===================== 6. GEMINI MIỄN PHÍ ===================== -->
 <section class="slide pp" data-s="6">
   <span class="tag">6 · GEMINI</span>
   <div class="secno" style="justify-content:center"><span class="num">06</span><span class="of">PHẦN 6 / 8</span></div>
-  <h2>Gemini miễn phí: làm thật</h2>
+  <h2>Demo: dùng Gemini miễn phí</h2>
   <p class="ai-how" style="margin:0 0 20px">Ví dụ: gửi <b>thư nhắc lịch</b> cho <b>3 học viên</b> theo <b>1 mẫu</b>.</p>
   <div class="flow ai-flow">
     <div class="st"><span class="ic">📁</span>1. Drive<br>kho tài liệu</div><span class="to">➜</span>
@@ -916,24 +889,6 @@ Thiếu thông tin thì hỏi lại, không tự bịa.</div>
   </div>
 </section>
 
-<section id="s7-6buoc" class="slide pp" data-s="7">
-  <span class="tag">7 · GIẢI QUYẾT VẤN ĐỀ</span>
-  <h2 style="margin-bottom:10px">Giải quyết vấn đề bằng AI: 6 bước</h2>
-  <div class="flow6">
-    <div class="s6"><b>Input</b><span>Nhận yêu cầu</span></div>
-    <div class="dn">↓</div>
-    <div class="s6"><b>Understand</b><span>Hiểu vấn đề</span></div>
-    <div class="dn">↓</div>
-    <div class="s6"><b>Plan</b><span>Lập kế hoạch</span></div>
-    <div class="dn">↓</div>
-    <div class="s6"><b>Execute</b><span>Thực hiện bằng AI và công cụ</span></div>
-    <div class="dn">↓</div>
-    <div class="s6"><b>Review</b><span>Kiểm tra kết quả</span></div>
-    <div class="dn">↓</div>
-    <div class="s6"><b>Improve</b><span>Điều chỉnh</span></div>
-  </div>
-</section>
-
 <section id="s7-vidu" class="slide pp" data-s="7">
   <span class="tag">7 · GIẢI QUYẾT VẤN ĐỀ</span>
   <h2 style="margin-bottom:12px">6 bước, như nấu một bữa cơm</h2>
@@ -966,9 +921,9 @@ Thiếu thông tin thì hỏi lại, không tự bịa.</div>
     <ul class="dot rp" data-k="2"><li><a data-to="s2-gom" href="#">AI là máy đoán chữ giỏi</a></li><li><a data-to="s2-sai" href="#">Nhưng có thể sai, vì AI không biết mình đúng hay sai</a></li></ul>
     <ul class="dot rp" data-k="3"><li><a data-to="s3-ngon" href="#">Nói bối cảnh cho AI</a></li><li><a data-to="s3-ngon" href="#">Câu trả lời đầu là bản nháp</a></li><li><a data-to="s3-ngon" href="#">Tài liệu và cách làm việc là hai thứ khác nhau</a></li><li><a data-to="s3-ngon" href="#">Việc lặp lại giao AI, việc cần phán đoán bạn giữ</a></li><li><a data-to="s3-ngon" href="#">Thử trước khi tin, tin rồi vẫn kiểm tra</a></li></ul>
     <ul class="dot rp" data-k="4"><li><a data-to="s4-ctr" href="#">Công thức C-T-R: Context, Task, Rules</a></li><li><a data-to="s4-4nl" href="#">4 năng lực: giao việc đúng, mô tả rõ, đánh giá, có trách nhiệm</a></li></ul>
-    <ul class="dot rp" data-k="5"><li><a data-to="s5-la" href="#">Context: tài liệu, chỉ dẫn, câu hỏi lúc này</a></li><li><a data-to="s5-co" href="#">Cho AI đủ bối cảnh thì kết quả tốt hơn</a></li></ul>
+    <ul class="dot rp" data-k="5"><li><a data-to="s5-la" href="#">Context: tài liệu, chỉ dẫn, câu hỏi lúc này</a></li><li><a data-to="s5-la" href="#">Cho AI đủ bối cảnh thì kết quả tốt hơn</a></li></ul>
     <ul class="dot rp" data-k="6"><li><a data-to="s6-b2" href="#">Dùng Google Drive + Gemini để có kho kiến thức riêng cho AI</a></li><li><a data-to="s6-b4" href="#">Soạn thư cho 3 học viên, đọc kỹ rồi mới bấm Gửi</a></li></ul>
-    <ul class="dot rp" data-k="7"><li><a data-to="s7-6buoc" href="#">6 bước: Nhận yêu cầu → Hiểu vấn đề → Lập kế hoạch → Thực hiện → Kiểm tra → Điều chỉnh</a></li><li><a data-to="s7-vidu" href="#">Ví dụ đời thường: nấu một bữa cơm</a></li></ul>
+    <ul class="dot rp" data-k="7"><li><a data-to="s7-vidu" href="#">6 bước: Nhận yêu cầu → Hiểu vấn đề → Lập kế hoạch → Thực hiện → Kiểm tra → Điều chỉnh</a></li><li><a data-to="s7-vidu" href="#">Ví dụ đời thường: nấu một bữa cơm</a></li></ul>
   </div>
   </div>
 </section>

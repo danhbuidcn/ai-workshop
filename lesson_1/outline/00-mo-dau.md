@@ -1,6 +1,6 @@
 # 0. Mở đầu (3 phút)
 
-Slide 1–3. Buổi học 60 phút, 41 slide, 8 mục. Nội dung gốc: [proposals.md](../../wip/2026-11-26/proposals.md). Slide không ghi số phút: số phút và lời nói chỉ ở `outline/`.
+Slide 1–3. Buổi học 60 phút, 36 slide, 8 mục. Nội dung gốc: [proposals.md](../../wip/2026-11-26/proposals.md). Slide không ghi số phút: số phút và lời nói chỉ ở `outline/`.
 
 ## Mục tiêu
 Cho học viên tư duy làm việc với AI (tư duy phản biện: không tin ngay, luôn kiểm tra). Học viên biết hôm nay học gì, học xong làm được gì.
@@ -38,9 +38,9 @@ Mục 1–7 mở bằng 1 slide chuyển phần (số 01–07). Mục 8 là 1 sl
 | 1. Tư duy phản biện | 4–9 | 6 |
 | 2. AI là gì | 10–15 | 8 |
 | 3. 5 nguyên tắc | 16–18 | 6 |
-| 4. Prompt Engineering | 19–24 | 9 |
-| 5. Context Engineering | 25–29 | 6 |
-| 6. Demo Gemini miễn phí | 30–36 | 12 |
-| 7. Giải quyết vấn đề bằng AI | 37–39 | 6 |
-| 8. Tổng kết | 40 | 3 |
-| Cảm ơn | 41 | 1 |
+| 4. Prompt Engineering | 19–23 | 9 |
+| 5. Context Engineering | 24–25 | 6 |
+| 6. Demo Gemini miễn phí | 26–32 | 12 |
+| 7. Giải quyết vấn đề bằng AI | 33–34 | 6 |
+| 8. Tổng kết | 35 | 3 |
+| Cảm ơn | 36 | 1 |

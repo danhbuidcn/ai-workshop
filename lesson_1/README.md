@@ -1,6 +1,6 @@
 # Buổi 1: Làm việc với AI — workshop 1 giờ
 
-Tài liệu cho buổi học 60 phút (41 slide, 8 mục) dành cho người không rành kỹ thuật, dùng ChatGPT hoặc Gemini bản miễn phí. Nội dung gốc: [proposals.md](../wip/2026-11-26/proposals.md).
+Tài liệu cho buổi học 60 phút (36 slide, 8 mục) dành cho người không rành kỹ thuật, dùng ChatGPT hoặc Gemini bản miễn phí. Nội dung gốc: [proposals.md](../wip/2026-11-26/proposals.md).
 
 Mục tiêu của khoá: có tư duy làm việc với AI (tư duy phản biện: không tin ngay, luôn kiểm tra).
 
@@ -33,12 +33,12 @@ Cách mở trên máy (Windows): tải repo về (nút **Code → Download ZIP**
 | 1 | Tư duy phản biện | 4–9 | 6 |
 | 2 | AI là gì | 10–15 | 8 |
 | 3 | 5 nguyên tắc | 16–18 | 6 |
-| 4 | Prompt Engineering (C-T-R, 4 năng lực) | 19–24 | 9 |
-| 5 | Context Engineering | 25–29 | 6 |
-| 6 | Demo: dùng Gemini miễn phí (Drive → sổ ghi chú → chỉ dẫn → gửi thư cho 3 người) | 30–36 | 12 |
-| 7 | Giải quyết vấn đề bằng AI (6 bước) | 37–39 | 6 |
-| 8 | Tổng kết (1 slide, bấm được) | 40 | 3 |
-| – | Cảm ơn | 41 | 1 |
+| 4 | Prompt Engineering (C-T-R, 4 năng lực) | 19–23 | 9 |
+| 5 | Context Engineering | 24–25 | 6 |
+| 6 | Demo: dùng Gemini miễn phí (Drive → sổ ghi chú → chỉ dẫn → gửi thư cho 3 người) | 26–32 | 12 |
+| 7 | Giải quyết vấn đề bằng AI (6 bước) | 33–34 | 6 |
+| 8 | Tổng kết (1 slide, bấm được) | 35 | 3 |
+| – | Cảm ơn | 36 | 1 |
 
 Tổng 60 phút. Số phút chỉ ghi ở đây và trong `outline/`, không ghi trên slide.
 

@@ -22,8 +22,7 @@
 # Prompt Engineering
 - Prompt là gì? Là câu bạn viết để giao việc cho AI.
 - Công thức C-T-R: Context (bối cảnh), Task (việc cần làm), Rules (quy tắc)
-- Ví dụ xấu: "Viết thông báo cho phụ huynh về buổi họp lớp."
-- Ví dụ tốt: có đủ bối cảnh, việc rõ, quy tắc rõ
+- Ví dụ xấu và tốt (1 slide, hai cột): xấu "Viết thông báo cho phụ huynh về buổi họp lớp."; tốt có đủ bối cảnh, việc rõ, quy tắc rõ
 - Sửa từng bước: nhận xét cụ thể để AI sửa tiếp
 - 4 năng lực cốt lõi khi làm việc với AI:
   - Giao việc đúng: việc nào giao AI, việc nào người giữ
@@ -31,13 +30,10 @@
   - Đánh giá: xét chất lượng, độ đúng, độ phù hợp của kết quả
   - Có trách nhiệm: dùng AI cẩn thận, minh bạch, tự chịu trách nhiệm
 # Context Engineering
-- Context (bối cảnh) là gì? Là thông tin AI cần biết để làm đúng việc.
+- Context: là thông tin AI cần biết để làm đúng việc (tiêu đề "Context", dòng nhỏ giải thích bên dưới)
 - Context gồm 3 phần: tài liệu, chỉ dẫn cách làm, câu hỏi lúc này
-- Ví dụ không có bối cảnh: dịch 本宫不会放过你 sang tiếng Việt. AI dịch trơn, sai cách xưng hô.
-- Ví dụ có bối cảnh: người nói là phi tần, nói với cung nữ, đang giận, cảnh hoàng cung. AI dịch: "Bản cung sẽ không tha cho ngươi!"
-- Câu hỏi cho cả lớp: phi tần nói với Hoàng đế có dùng "bản cung" không?
 - Chốt: cùng một câu, thêm bối cảnh thì kết quả khác hẳn
-# Demo: dùng Gemini miễn phí
+# Demo: dùng Gemini miễn phí (tiêu đề slide: "Demo: dùng Gemini miễn phí")
 - Việc làm thật: gửi thư nhắc lịch cho 3 học viên theo 1 mẫu
 - Tổng quan 5 bước: Drive → sổ ghi chú → chỉ dẫn → soạn thư → đọc kỹ rồi gửi
 - Bước 1: kho tài liệu trên Drive. Tạo 1 thư mục, bỏ 3 file vào.
@@ -49,7 +45,7 @@
 - Chốt: AI soạn nhanh, người gửi chịu trách nhiệm
 - Áp dụng 4 năng lực vừa học: giao việc, mô tả, đánh giá, chịu trách nhiệm
 # Tư duy giải quyết vấn đề bằng AI
-- Sơ đồ 6 bước: Input (Nhận yêu cầu) → Understand (Hiểu vấn đề) → Plan (Lập kế hoạch) → Execute (Thực hiện bằng AI và công cụ) → Review (Kiểm tra kết quả) → Improve (Điều chỉnh)
+- (Đã bỏ slide sơ đồ 6 bước dọc; 6 bước nằm ở slide ví dụ nấu cơm)
 - Input (Nhận yêu cầu): nói rõ việc cần làm và thông tin đang có. Như đưa đề bài cho người giúp việc.
 - Understand (Hiểu vấn đề): làm rõ mình muốn gì. Chưa rõ thì nhờ AI hỏi ngược. Như hỏi lại "ý chị là sao?".
 - Plan (Lập kế hoạch): chia việc thành các bước nhỏ. Như viết danh sách đi chợ.
