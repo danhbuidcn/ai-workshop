@@ -2,6 +2,7 @@
 ## Handoff (2026-11-26)
 - Bị chặn ở bước 2: Chrome của owner vẫn đang chạy (pid 21047, mở ~7 giờ, `SingletonLock` còn) trên `~/.config/google-chrome`, nên không mở được profile "Văn Thượng" (= `Profile 6`) bằng Playwright. Không tắt Chrome của owner, không copy profile đăng nhập sang chỗ khác (tránh hỏng profile / dùng cookie ngoài ý owner).
 - Cần owner: đóng hẳn Chrome (kiểm tra `pgrep -a chrome` trống), rồi chạy lại worker. Playwright cũng chưa cài cho python; có sẵn `~/.cache/ms-playwright/chromium-1234`.
+- Lần resume thứ 2: Chrome pid 21047 vẫn chạy (mở 7h13), `SingletonLock` còn → vẫn bị chặn, không làm gì thêm.
 - Bước 1 đã làm: danh sách câu hỏi ở mục "Câu hỏi cho ChatGPT" bên dưới. Bước tiếp theo: bước 2.
 ### Câu hỏi cho ChatGPT
 1. Gửi nguyên tắc slide của owner (ít chữ, 1 ý/slide, tiêu đề là kết luận, ưu tiên hình, không lặp, chữ ≥12px). Hỏi: với nguyên tắc này, phần 1 (tư duy phản biện) rút còn 1 slide thì giữ ý gì, bỏ ý gì?
