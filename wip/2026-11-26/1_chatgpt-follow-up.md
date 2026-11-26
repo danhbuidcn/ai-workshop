@@ -26,23 +26,7 @@ Cách mới: Chrome THƯỜNG (không cờ automation) tự mở riêng, Playwri
 
 **Trọng tâm nội dung (owner, 2026-11-26):** chỉ tập trung vào TƯ DUY sử dụng AI để giải quyết vấn đề trong cuộc sống (cách nghĩ, cách hỏi, cách kiểm tra kết quả, ví dụ đời thường). Không đi sâu kiến thức kĩ thuật/công cụ. Khi hỏi ChatGPT và viết `proposals.md`: mỗi slide/phần phải trả lời được "giúp người nghe tư duy hoặc giải quyết việc đời thường thế nào". Phần nào chỉ là kiến thức kĩ thuật, không phục vụ mục tiêu này → đề xuất bỏ hoặc rút gọn.
 
-## Handoff (2026-11-26, lần resume 6)
-- Mở lại `~/.cache/pw-chatgpt`: chatgpt.com hiện trang Cloudflare "Verify you are human" (ô tích), chưa tới trang chat, chưa thấy ô nhập/thanh bên. Worker không vượt kiểm tra này. Chờ owner tích ô: cửa sổ bị đóng giữa chừng (Playwright báo "browser has been closed"), chưa tới 10 phút. Không còn tiến trình chạy; profile giữ lại.
-- Cần owner: chạy lại worker, rồi tích ô Cloudflare trong cửa sổ hiện ra (và đăng nhập nếu cần), KHÔNG đóng cửa sổ. Hoặc chat tay theo 8 câu hỏi dưới, dán vào `chatgpt-follow-up.md`. Làm tiếp từ bước 2.
-## Handoff (2026-11-26, lần resume 5)
-- Đã mở cửa sổ Playwright headed (`channel=chrome`, `~/.cache/pw-chatgpt`, quyền 700) vào chatgpt.com, chờ 10 phút: chưa đăng nhập (TIMEOUT). Đã đóng cửa sổ, không còn tiến trình chạy. Thư mục `~/.cache/pw-chatgpt` giữ lại.
-- Cần owner: có mặt trước máy lúc worker chạy để đăng nhập trong cửa sổ hiện ra (hoặc chat tay theo 8 câu hỏi dưới, dán vào `chatgpt-follow-up.md`). Rồi chạy lại worker, làm từ bước 2.
-## Handoff (2026-11-26, lần resume 4)
-- Đã copy `Profile 6` (bỏ cache) + `Local State` sang `~/.cache/pw-vanthuong`, mở bằng Playwright `channel=chrome`. ChatGPT hiện trang chưa đăng nhập ("Đăng nhập / Đăng ký miễn phí"): bản copy mất đăng nhập (cookie không giải mã được ngoài profile gốc). Theo quy định owner: dừng, báo owner. Đã xoá bản copy và file tạm.
-- Cần owner chọn: (b) tự chat bằng tay theo danh sách câu hỏi dưới, dán vào `chatgpt-follow-up.md`; hoặc (c) cho phép mở cửa sổ Playwright riêng để owner tự đăng nhập (mật khẩu/2FA), worker chạy lại.
-## Handoff cũ (2026-11-26)
-- Bị chặn ở bước 2: Chrome của owner vẫn đang chạy (pid 21047, mở ~7 giờ, `SingletonLock` còn) trên `~/.config/google-chrome`, nên không mở được profile "Văn Thượng" (= `Profile 6`) bằng Playwright. Không tắt Chrome của owner, không copy profile đăng nhập sang chỗ khác (tránh hỏng profile / dùng cookie ngoài ý owner).
-- Cần owner: đóng hẳn Chrome (kiểm tra `pgrep -a chrome` trống), rồi chạy lại worker. Playwright cũng chưa cài cho python; có sẵn `~/.cache/ms-playwright/chromium-1234`.
-- Lần resume thứ 2: Chrome pid 21047 vẫn chạy (mở 7h13), `SingletonLock` còn → vẫn bị chặn, không làm gì thêm.
-- Lần resume thứ 3 (2026-11-26): Chrome của owner đã đóng, profile mở được. Nhưng Playwright (`/tmp/pw42/node_modules/playwright-core`, `channel:'chrome'`, Chrome 149) mở thẳng `~/.config/google-chrome` + `--profile-directory=Profile 6` thì treo (Chrome từ bản 136 chặn remote-debugging trên thư mục profile mặc định). Đã tắt tiến trình Chrome do mình mở. Cách duy nhất còn lại là copy profile đăng nhập sang thư mục khác (có cookie) — mình không tự làm vì owner chưa cho phép.
-- Cần owner chọn 1: (a) cho phép copy `Profile 6` sang `/tmp/...` để Playwright dùng; (b) tự chat với ChatGPT bằng tay theo danh sách câu hỏi dưới đây rồi dán trả lời vào `chatgpt-follow-up.md`; (c) đăng nhập ChatGPT trong profile Playwright riêng (cần owner nhập mật khẩu/2FA).
-- Bước 1 đã làm: danh sách câu hỏi ở mục "Câu hỏi cho ChatGPT" bên dưới. Bước tiếp theo: bước 2.
-### Câu hỏi cho ChatGPT
+## Câu hỏi cho ChatGPT
 1. Gửi nguyên tắc slide của owner (ít chữ, 1 ý/slide, tiêu đề là kết luận, ưu tiên hình, không lặp, chữ ≥12px). Hỏi: với nguyên tắc này, phần 1 (tư duy phản biện) rút còn 1 slide thì giữ ý gì, bỏ ý gì?
 2. Phần 2 "AI là gì": 2 slide A/B có đủ không? Slide 12 "2 loại AI" nên giữ, gộp hay bỏ?
 3. Phần 4 "5 nguyên tắc": rút còn 2 slide thì giữ 4 ý nào; Projects/Skills chuyển buổi 2 hay 3?
@@ -61,7 +45,12 @@ Owner (2026-11-26): Đã đóng Chrome. Chat tiếp với ChatGPT (tài khoản 
 ## Plan
 - [x] Đọc `chatgpt-summary.md` và `chatgpt-share.md`; lập danh sách câu hỏi cần ChatGPT làm rõ (mục 1–9 chưa làm, slide 12 "2 loại AI", buổi 2–3, lộ trình tổng, format)
 - [x] (xong: nối Chrome của owner qua CDP 9222, hỏi đủ 8 câu, đã lưu [chatgpt-follow-up.md](chatgpt-follow-up.md)) Mở Playwright với profile "Văn Thượng", chat tiếp với ChatGPT từng câu hỏi; gửi nguyên tắc slide của owner; lưu hỏi/đáp vào `wip/2026-11-26/chatgpt-follow-up.md`
-- [ ] Viết `wip/2026-11-26/proposals.md` cho owner duyệt, mỗi đề xuất 1 mục: slide nào / lộ trình / format nào, sửa gì, vì sao, trước-sau ngắn. Có checkbox duyệt cho từng mục
-- [ ] Chỉ sửa trực tiếp lỗi nhỏ rõ ràng; ghi lại đã sửa gì
-- [ ] Ghi kết quả ở mục Kết quả; thêm dòng vào `wip/2026-11-26/index.md`
+- [x] (xong: [proposals.md](proposals.md), 14 mục có checkbox) Viết `wip/2026-11-26/proposals.md` cho owner duyệt, mỗi đề xuất 1 mục: slide nào / lộ trình / format nào, sửa gì, vì sao, trước-sau ngắn. Có checkbox duyệt cho từng mục
+- [x] (không có lỗi nhỏ cần sửa) Chỉ sửa trực tiếp lỗi nhỏ rõ ràng; ghi lại đã sửa gì
+- [x] Ghi kết quả ở mục Kết quả; thêm dòng vào `wip/2026-11-26/index.md`
 ## Kết quả
+- Nối vào Chrome thường của owner qua CDP (`127.0.0.1:9222`, đã đăng nhập, không bị Cloudflare chặn), mở chat "Bổ sung nội dung workshop AI", hỏi đủ 8 câu. Không đóng cửa sổ của owner, không còn tiến trình của mình.
+- Hỏi/đáp nguyên văn: [chatgpt-follow-up.md](chatgpt-follow-up.md). Đề xuất để owner duyệt: [proposals.md](proposals.md) (A: slide buổi 1, B: lộ trình, C: buổi 2–3, D: format).
+- Không sửa slide nào (đều là đổi lớn).
+- Quyết định của mình: coi mục "lần 7" là đã duyệt; ChatGPT tự mâu thuẫn về Harness (câu 6 giữ, câu 7 bỏ) → để owner quyết ở mục C2. Ví dụ 本宫 cần owner kiểm tra sắc thái (ai nói câu này).
+- Còn lại: owner tick các mục trong proposals.md; sau đó mới sửa slide.
