@@ -14,6 +14,14 @@ Cách copy profile đã thử, mất đăng nhập. Owner chọn: đăng nhập 
 
 **Cập nhật owner (lần 6):** owner báo đã đăng nhập trong cửa sổ lần trước nhưng worker không nhận ra. Profile `~/.cache/pw-chatgpt` có thể đã lưu phiên đăng nhập: mở lại, nếu thấy ô nhập chat hoặc danh sách chat ở thanh bên thì coi là đã đăng nhập, làm tiếp ngay. Đừng chỉ dựa vào việc nút "Đăng nhập" biến mất; chụp ảnh màn hình để kiểm tra. Chưa thấy đăng nhập thì chờ owner (owner đang ngồi trước máy), tối đa 10 phút. Chat cần chat tiếp: "Bổ sung nội dung workshop AI".
 
+## Đổi cách mở browser (2026-11-26, lần 7) — chờ owner ok
+Vấn đề: Chrome do Playwright mở (có cờ automation) bị Cloudflare chặn, chatgpt.com kẹt "Just a moment…" và reload liên tục.
+Cách mới: Chrome THƯỜNG (không cờ automation) tự mở riêng, Playwright chỉ nối vào bằng CDP (`chromium.connect_over_cdp`).
+- Owner chạy: `google-chrome --user-data-dir=$HOME/.cache/pw-chatgpt --remote-debugging-port=9222 --remote-debugging-address=127.0.0.1 --no-first-run https://chatgpt.com/` (profile riêng, không phải thư mục mặc định, nên Chrome 149 cho phép cổng debug; chỉ nghe trên localhost).
+- Owner tự đăng nhập ChatGPT một lần, để cửa sổ mở.
+- Worker nối vào `http://127.0.0.1:9222`, mở chat "Bổ sung nội dung workshop AI", chat theo 8 câu hỏi. Không tự launch Chrome, không đóng cửa sổ của owner.
+- Vẫn bị Cloudflare chặn: dừng, báo owner chọn cách tự chat.
+
 ## Handoff (2026-11-26, lần resume 6)
 - Mở lại `~/.cache/pw-chatgpt`: chatgpt.com hiện trang Cloudflare "Verify you are human" (ô tích), chưa tới trang chat, chưa thấy ô nhập/thanh bên. Worker không vượt kiểm tra này. Chờ owner tích ô: cửa sổ bị đóng giữa chừng (Playwright báo "browser has been closed"), chưa tới 10 phút. Không còn tiến trình chạy; profile giữ lại.
 - Cần owner: chạy lại worker, rồi tích ô Cloudflare trong cửa sổ hiện ra (và đăng nhập nếu cần), KHÔNG đóng cửa sổ. Hoặc chat tay theo 8 câu hỏi dưới, dán vào `chatgpt-follow-up.md`. Làm tiếp từ bước 2.
