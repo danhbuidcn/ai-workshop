@@ -14,6 +14,9 @@ Cách copy profile đã thử, mất đăng nhập. Owner chọn: đăng nhập 
 
 **Cập nhật owner (lần 6):** owner báo đã đăng nhập trong cửa sổ lần trước nhưng worker không nhận ra. Profile `~/.cache/pw-chatgpt` có thể đã lưu phiên đăng nhập: mở lại, nếu thấy ô nhập chat hoặc danh sách chat ở thanh bên thì coi là đã đăng nhập, làm tiếp ngay. Đừng chỉ dựa vào việc nút "Đăng nhập" biến mất; chụp ảnh màn hình để kiểm tra. Chưa thấy đăng nhập thì chờ owner (owner đang ngồi trước máy), tối đa 10 phút. Chat cần chat tiếp: "Bổ sung nội dung workshop AI".
 
+## Handoff (2026-11-26, lần resume 6)
+- Mở lại `~/.cache/pw-chatgpt`: chatgpt.com hiện trang Cloudflare "Verify you are human" (ô tích), chưa tới trang chat, chưa thấy ô nhập/thanh bên. Worker không vượt kiểm tra này. Chờ owner tích ô: cửa sổ bị đóng giữa chừng (Playwright báo "browser has been closed"), chưa tới 10 phút. Không còn tiến trình chạy; profile giữ lại.
+- Cần owner: chạy lại worker, rồi tích ô Cloudflare trong cửa sổ hiện ra (và đăng nhập nếu cần), KHÔNG đóng cửa sổ. Hoặc chat tay theo 8 câu hỏi dưới, dán vào `chatgpt-follow-up.md`. Làm tiếp từ bước 2.
 ## Handoff (2026-11-26, lần resume 5)
 - Đã mở cửa sổ Playwright headed (`channel=chrome`, `~/.cache/pw-chatgpt`, quyền 700) vào chatgpt.com, chờ 10 phút: chưa đăng nhập (TIMEOUT). Đã đóng cửa sổ, không còn tiến trình chạy. Thư mục `~/.cache/pw-chatgpt` giữ lại.
 - Cần owner: có mặt trước máy lúc worker chạy để đăng nhập trong cửa sổ hiện ra (hoặc chat tay theo 8 câu hỏi dưới, dán vào `chatgpt-follow-up.md`). Rồi chạy lại worker, làm từ bước 2.
