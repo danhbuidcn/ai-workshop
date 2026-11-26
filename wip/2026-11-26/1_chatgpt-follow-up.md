@@ -1,4 +1,17 @@
 # Chat tiếp với ChatGPT: hỏi thêm về slide, lộ trình, format
+## Handoff (2026-11-26)
+- Bị chặn ở bước 2: Chrome của owner vẫn đang chạy (pid 21047, mở ~7 giờ, `SingletonLock` còn) trên `~/.config/google-chrome`, nên không mở được profile "Văn Thượng" (= `Profile 6`) bằng Playwright. Không tắt Chrome của owner, không copy profile đăng nhập sang chỗ khác (tránh hỏng profile / dùng cookie ngoài ý owner).
+- Cần owner: đóng hẳn Chrome (kiểm tra `pgrep -a chrome` trống), rồi chạy lại worker. Playwright cũng chưa cài cho python; có sẵn `~/.cache/ms-playwright/chromium-1234`.
+- Bước 1 đã làm: danh sách câu hỏi ở mục "Câu hỏi cho ChatGPT" bên dưới. Bước tiếp theo: bước 2.
+### Câu hỏi cho ChatGPT
+1. Gửi nguyên tắc slide của owner (ít chữ, 1 ý/slide, tiêu đề là kết luận, ưu tiên hình, không lặp, chữ ≥12px). Hỏi: với nguyên tắc này, phần 1 (tư duy phản biện) rút còn 1 slide thì giữ ý gì, bỏ ý gì?
+2. Phần 2 "AI là gì": 2 slide A/B có đủ không? Slide 12 "2 loại AI" nên giữ, gộp hay bỏ?
+3. Phần 4 "5 nguyên tắc": rút còn 2 slide thì giữ 4 ý nào; Projects/Skills chuyển buổi 2 hay 3?
+4. Ví dụ Context 本宫不会放过你: đặt ở slide nào, mấy slide, có thay cho phần nào cũ không?
+5. Phần 7–8 tổng kết + bài tập: đề xuất 1 slide tổng kết, 1 slide bài tập.
+6. Lộ trình tổng 3 buổi: thứ tự, thời lượng mỗi buổi, Safety & Privacy và Evaluation đặt buổi nào?
+7. Buổi 2 (Workflow, Agent, Harness) và buổi 3 (RAG, automation): có quá tải không, cắt gì?
+8. Format buổi học: tỉ lệ nói/demo/thực hành, số slide mỗi buổi.
 ## Input
 Owner (2026-11-26): Đã đóng Chrome. Chat tiếp với ChatGPT (tài khoản thuongvip99nd@gmail.com, profile Chrome "Văn Thượng"). Nếu cần sửa slide nào, hoặc sửa lộ trình / format nào thì báo owner để owner review. Không tự sửa phần lớn.
 ## Context
@@ -7,7 +20,7 @@ Owner (2026-11-26): Đã đóng Chrome. Chat tiếp với ChatGPT (tài khoản 
 - Nguyên tắc slide của owner: bỏ thông tin vô nghĩa, ít chữ, mỗi slide 1 ý, tiêu đề nói kết luận, ưu tiên hình, không lặp ý, chữ không nhỏ hơn 12px.
 - Quyền sửa: sửa được lỗi nhỏ rõ ràng (chính tả, chữ thừa). Mọi thay đổi slide lớn, lộ trình (thứ tự/số phần/thời lượng), format buổi học: KHÔNG sửa, chỉ ghi đề xuất vào file để owner duyệt.
 ## Plan
-- [ ] Đọc `chatgpt-summary.md` và `chatgpt-share.md`; lập danh sách câu hỏi cần ChatGPT làm rõ (mục 1–9 chưa làm, slide 12 "2 loại AI", buổi 2–3, lộ trình tổng, format)
+- [x] Đọc `chatgpt-summary.md` và `chatgpt-share.md`; lập danh sách câu hỏi cần ChatGPT làm rõ (mục 1–9 chưa làm, slide 12 "2 loại AI", buổi 2–3, lộ trình tổng, format)
 - [ ] Mở Playwright với profile "Văn Thượng", chat tiếp với ChatGPT từng câu hỏi; gửi nguyên tắc slide của owner; lưu hỏi/đáp vào `wip/2026-11-26/chatgpt-follow-up.md`
 - [ ] Viết `wip/2026-11-26/proposals.md` cho owner duyệt, mỗi đề xuất 1 mục: slide nào / lộ trình / format nào, sửa gì, vì sao, trước-sau ngắn. Có checkbox duyệt cho từng mục
 - [ ] Chỉ sửa trực tiếp lỗi nhỏ rõ ràng; ghi lại đã sửa gì
