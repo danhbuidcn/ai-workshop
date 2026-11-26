@@ -1,39 +1,60 @@
-# Đề xuất cho owner duyệt (từ chat ChatGPT, 2026-11-26)
-Nguồn: [chatgpt-follow-up.md](chatgpt-follow-up.md). Chưa sửa slide nào. Tick `[x]` mục đồng ý, ghi chú nếu sửa.
-
-## A. Slide buổi 1
-- [ ] **A1. Phần 1 (tư duy phản biện): rút còn 1 slide.**
-  - Trước: 4 slide (định nghĩa, 3 cấp độ, mục tiêu, ví dụ tảo hôn).
-  - Sau: 1 slide, tiêu đề "AI có thể sai, đừng tin mọi thứ AI nói". Giữ: AI sai mà vẫn tự tin; kiểm tra thông tin quan trọng; người dùng chịu trách nhiệm. Bỏ: định nghĩa dài, 3 cấp độ, mục tiêu, ví dụ ngoài AI.
-  - Vì sao: hợp nguyên tắc "1 ý/slide, ít chữ".
-- [ ] **A2. Phần 2 "AI là gì": giữ 2 slide A/B; bỏ slide 12 "2 loại AI".**
-  - A: AI là gì (ví dụ lọc spam, gợi ý video, dịch). B: ChatGPT là gì (sơ đồ AI → LLM → GPT → ChatGPT).
-  - Slide 12: bỏ (hoặc dời buổi 3 làm mở rộng). Vì sao: không giúp dùng AI tốt hơn, thêm thuật ngữ.
-- [ ] **A3. Phần 4 "5 nguyên tắc": 6 slide → 2 slide.**
-  - Slide 1: 4 ý (cung cấp Context; không tin tuyệt đối; làm theo vòng lặp; người kiểm duyệt).
-  - Slide 2: các cách dùng AI (chat, tài liệu, hướng dẫn, tái dùng cấu hình).
-  - Projects/Skills: chuyển buổi 2 (ChatGPT chọn buổi 2; RAG/Knowledge Base buổi 3).
-- [ ] **A4. Ví dụ Context 本宫不会放过你: 2 slide, đặt ở phần Prompt Engineering, sau C-T-R, trước Iteration.**
-  - Slide A (không context): dịch trơn, sai xưng hô. Slide B (có context: người nói, người nghe, bối cảnh, sắc thái): "Bản cung sẽ không tha cho ngươi!".
-  - Thay: ví dụ Prompt/Context cũ nếu trùng ý. Không thêm slide định nghĩa Context dài.
-  - Lưu ý: ChatGPT ví dụ "Thái tử – Cung nữ" và dịch "Bản cung"; owner nên kiểm tra lại sắc thái (bản cung thường là phi tần nói, không phải Thái tử).
-- [ ] **A5. Phần 7–8: 1 slide tổng kết + 1 slide bài tập.**
-  - Tổng kết: "Muốn AI làm tốt, hãy giao việc và cung cấp đủ thông tin" (Prompt, Context, Review + hình).
-  - Bài tập: chọn 1 việc học/ngôn ngữ, viết Prompt theo C-T-R, thêm Context, review ít nhất 1 lần; nộp Prompt đầu + Context + kết quả cuối.
-
-## B. Lộ trình 3 buổi
-- [ ] **B1. Giữ thứ tự 1 → 2 → 3, mỗi buổi 120 phút.** Buổi 1: AI + Prompt + Context. Buổi 2: Workflow & Agent. Buổi 3: Ứng dụng & Automation (xây AI Assistant).
-- [ ] **B2. Safety & Privacy và Evaluation đặt cả hai buổi.** Cơ bản ở buổi 1 (không chia sẻ dữ liệu nhạy cảm, kiểm tra độ đúng, nguồn); nâng cao ở buổi 3 (tiêu chí kiểm thử, quyền truy cập, người duyệt).
-- [ ] **B3. Dự án xuyên suốt: "AI Assistant hỗ trợ giáo viên ngoại ngữ"** (buổi 1 hiểu yêu cầu/tài liệu, buổi 2 thiết kế quy trình, buổi 3 xây trợ lý).
-
-## C. Buổi 2 và 3 (có quá tải không)
-- [ ] **C1. Có, quá tải với sinh viên Ngôn ngữ. Buổi 2: giữ Workflow, Agent, Tool Calling, Human in the Loop; Projects/Skills chỉ giới thiệu.**
-- [ ] **C2. Harness: cần owner quyết.** Câu 6 ChatGPT để Harness ở buổi 2; câu 7 bảo bỏ khỏi slide, chỉ dùng làm tư duy khi thiết kế demo. Gợi ý: không đưa thuật ngữ vào slide (mục tiêu buổi 1 trước đó đã bảo Harness là khái niệm kỹ thuật).
-- [ ] **C3. Buổi 3: giữ Knowledge Base, Automation, xây AI Assistant, Evaluation; RAG chỉ giải thích nguyên lý (không Embedding, Vector DB); Safety nâng cao rút gọn.**
-
-## D. Format buổi học
-- [ ] **D1. Tỉ lệ giải thích / demo / thực hành:** buổi 1 30/30/40; buổi 2 25/35/40; buổi 3 20/25/55.
-- [ ] **D2. Số slide (không tính slide tiêu đề/chuyển phần):** buổi 1 12–15; buổi 2 10–12; buổi 3 8–10. Mỗi slide 1–2 phút; để 5–10 phút cuối hỏi đáp.
-
-## Đã sửa trực tiếp
-- Không có (không có lỗi nhỏ rõ ràng cần sửa trong lần này).
+# Tư duy phản biện
+- Phản biện là gì?
+- 3 cấp độ tư duy (lấy nội dung từ slide hiện tại)
+- Tại sao phải phát triển tư duy phản biện?
+- Mục tiêu: vượt qua "cái tôi phi lý"
+- Tại sao tư duy phản biện lại quan trọng khi làm việc với AI
+# AI là gì
+- AI (trí tuệ nhân tạo): công nghệ giúp máy làm việc cần đầu óc người. Ví dụ: Gmail lọc thư rác, YouTube gợi ý video, dịch chữ.
+- AI gồm các lớp, từ lớn đến nhỏ: AI nói chung → học máy (máy tự học từ dữ liệu) → mô hình ngôn ngữ lớn (máy đọc rất nhiều chữ để đoán chữ tiếp theo) → ứng dụng để bạn trò chuyện.
+- Ví dụ đời thường: như điện thoại có vỏ bên ngoài, bên trong là bộ xử lý. Ứng dụng là vỏ, mô hình là bên trong.
+- Công cụ phổ biến: ChatGPT (hãng OpenAI), Gemini (Google), Claude (Anthropic). Tên khác nhau, cách dùng giống nhau.
+- Vì AI đoán chữ nên có lúc bịa ra điều không có thật mà vẫn nói rất tự tin.
+- Chốt: AI bắt chước rất giỏi, nhưng không biết mình đúng hay sai.
+# 5 nguyên tắc khi làm việc với AI
+- 1. AI giỏi viết và suy luận, nhưng hoàn cảnh công việc chỉ bạn biết. Bạn cho đủ thông tin, AI mới làm tốt.
+- 2. Câu trả lời đầu tiên chỉ là bản nháp. Cứ nhờ sửa tiếp: "ngắn hơn", "thân thiện hơn".
+- 3. Kho tài liệu (nơi để thông tin) và cách làm việc (quy trình lặp lại) là hai thứ khác nhau. Nên dùng cả hai.
+- 4. Việc lặp lại, có khuôn mẫu thì giao AI. Quyết định cần chịu trách nhiệm thì bạn giữ.
+- 5. Thử trước khi tin: cho AI làm một việc bạn đã biết đáp án, xem có đúng không. Sau đó vẫn kiểm tra mỗi lần.
+# Prompt Engineering
+- Prompt là câu bạn viết để giao việc cho AI.
+- Công thức C-T-R: Context (bối cảnh: bạn là ai, cho ai, tình huống gì), Task (việc cần làm, 1 việc rõ ràng), Rules (quy tắc: dài bao nhiêu, giọng gì).
+- Ví dụ xấu: "Viết thông báo cho phụ huynh về buổi họp lớp."
+- Ví dụ tốt: nói rõ giáo viên lớp 7A, họp 19h thứ Sáu phòng 204 (Context); viết thông báo mời họp (Task); dưới 60 chữ, giọng thân thiện, thiếu thông tin thì hỏi lại (Rules).
+- Lặp để chỉnh: nhận xét cụ thể để AI sửa tiếp.
+- 4 năng lực cốt lõi khi làm việc với AI:
+  - Giao việc đúng (Delegation): chọn việc nào giao AI, việc nào người giữ.
+  - Mô tả rõ (Description): nói với AI cho hiệu quả, chính là công thức C-T-R.
+  - Đánh giá (Discernment): xét chất lượng, độ đúng, độ phù hợp của kết quả.
+  - Có trách nhiệm (Diligence): dùng AI cẩn thận, minh bạch, tự chịu trách nhiệm.
+# Context Engineering
+- Context (bối cảnh) là thông tin AI cần biết để làm đúng việc.
+- Gồm 3 phần: Knowledge (tài liệu, kiến thức), Instructions (chỉ dẫn cách làm), Prompt (câu hỏi lúc này).
+- Ví dụ không có bối cảnh: nhờ "Dịch 本宫不会放过你 sang tiếng Việt." AI dịch trơn, sai cách xưng hô.
+- Ví dụ có bối cảnh: người nói là phi tần trong hoàng cung, nói với cung nữ, giọng đe dọa. AI dịch: "Bản cung sẽ không tha cho ngươi!"
+- Chốt: cùng một câu, thêm bối cảnh thì kết quả khác hẳn.
+# Demo: dùng Gemini miễn phí
+- Giữ toàn bộ các slide hiện có.
+- Việc làm thật: soạn thư nhắc lịch cho 3 học viên theo 1 mẫu.
+- Bước 1: bỏ 3 file (quy định lớp, mẫu thư, danh sách học viên) vào thư mục Google Drive.
+- Bước 2: nối Drive vào Gemini bằng sổ ghi chú. Sổ ghi chú là kho kiến thức của Gemini.
+- Bước 3: viết Instructions (chỉ dẫn) cho sổ ghi chú.
+- Bước 4: nhờ Gemini soạn thư nháp cho An, Bình, Chi.
+- Bước 5: đọc kỹ thư nháp trong Gmail, đúng rồi mới bấm Gửi. AI soạn nhanh, người gửi chịu trách nhiệm.
+- Cũng giới thiệu: tài liệu, Gem, Canvas, Deep Research (theo slide hiện có).
+# Tư duy giải quyết vấn đề bằng AI
+- 6 bước: Input → Understand → Plan → Execute → Review → Improve.
+- Input (đầu vào): nói rõ việc cần làm và thông tin đang có.
+- Understand (hiểu): làm rõ mình muốn gì. Chưa rõ thì nhờ AI hỏi ngược.
+- Plan (lập kế hoạch): chia việc thành các bước nhỏ.
+- Execute (thực hiện): viết prompt, nhờ AI làm từng bước.
+- Review (kiểm tra): kết quả có đúng ý mình không, có chỗ nào sai không.
+- Improve (cải thiện): sửa lại và thử tiếp cho đến khi dùng được.
+# Tổng kết
+- Tư duy phản biện: tin vì có bằng chứng, luôn kiểm tra kết quả AI.
+- AI là gì: máy đoán chữ giỏi, nhưng có thể sai.
+- 5 nguyên tắc: cho đủ thông tin, coi bản đầu là bản nháp, giữ quyết định quan trọng, thử trước khi tin.
+- 4 năng lực: giao việc đúng, mô tả rõ, đánh giá, có trách nhiệm.
+- Prompt C-T-R và Context: cho AI đủ bối cảnh thì kết quả tốt hơn.
+- 6 bước: Input → Understand → Plan → Execute → Review → Improve.

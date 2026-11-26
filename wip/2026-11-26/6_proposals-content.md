@@ -36,8 +36,14 @@ Owner trình bày trong 60 phút. Chỉ cần làm nội dung, không làm phầ
 - Format file: đúng khuôn trên, mỗi mục một `# ...`, bên dưới `- ...`. Không bảng, không checkbox (trừ khi owner yêu cầu).
 - Không sửa `lesson_1/`.
 ## Plan
-- [ ] Đọc các slide hiện tại trong `lesson_1/index.html` (chỉ text): "Cách giao việc" (4 năng lực / 4D), "Tư duy phản biện", "AI là gì", "Bản đồ AI", "5 nguyên tắc", "Context", "Dùng Gemini miễn phí", "Tổng kết"; ghi nguồn cho từng mục
-- [ ] Viết `proposals.md` theo đúng format 8 mục ở Context (gạch đầu dòng, dễ hiểu)
-- [ ] Tự kiểm: đủ 8 mục, đúng thứ tự, không có mục thực hành, không tiếng Anh lẫn tiếng Việt quá nhiều trong câu, mục 4 có đủ 4 năng lực
-- [ ] Ghi Kết quả trong file này (danh sách nguồn slide, điểm chưa chắc); thêm dòng index
+- [x] Đọc các slide hiện tại trong `lesson_1/index.html` (chỉ text): "Cách giao việc" (4 năng lực / 4D), "Tư duy phản biện", "AI là gì", "Bản đồ AI", "5 nguyên tắc", "Context", "Dùng Gemini miễn phí", "Tổng kết"; ghi nguồn cho từng mục
+- [x] Viết `proposals.md` theo đúng format 8 mục ở Context (gạch đầu dòng, dễ hiểu)
+- [x] Tự kiểm: đủ 8 mục, đúng thứ tự, không có mục thực hành, không tiếng Anh lẫn tiếng Việt quá nhiều trong câu, mục 4 có đủ 4 năng lực
+- [x] Ghi Kết quả trong file này (danh sách nguồn slide, điểm chưa chắc); thêm dòng index
 ## Kết quả
+- Đã viết lại [proposals.md](proposals.md) (wip/2026-11-26/) đúng khuôn `# mục` + `- ý`, 8 mục đúng thứ tự, không mục thực hành.
+- Nguồn slide (`lesson_1/index.html`): mục 1 = s1-phanbien/capdo/taisao/caitoi (giữ nguyên văn owner, không thêm ý); mục 2 = s2-ai, s2-sai, s3-bando; mục 3 = s4-ngon, s4-1..5 (dịch từ tiếng Anh sang Việt); mục 4 = s5-ctr, s5-4nl, s4-vidu; mục 5 = s4-1 + ví dụ 本宫; mục 6 = s6-*; mục 7 = s8-quytrinh (6 bước theo Context); mục 8 = slide tổng kết.
+- Xác nhận: "4 năng lực" = khung 4D ở slide s5-4nl (Delegation, Description, Discernment, Diligence). Đã đưa vào mục 4.
+- Quyết định của worker: ví dụ 本宫 cho người nói là phi tần, nghe là cung nữ, dịch "Bản cung sẽ không tha cho ngươi!". Mục 6 liệt kê Gem/Canvas/Deep Research theo Context nhưng slide hiện tại chỉ có Drive + sổ ghi chú + Instructions + soạn thư (không có slide Gem/Canvas/Deep Research riêng) — owner kiểm lại. Slide 10 "đã sửa" chưa tồn tại trong `lesson_1` (task 4 chờ duyệt), nên mục 2 viết theo Context.
+- Điểm chưa chắc: 6 bước ở mục 7 là mô tả mới, chưa có slide; mục 8 không có tiêu đề slide tổng kết chi tiết nên tự tóm.
+- Không sửa `wip/index.md` (coordinator làm).
