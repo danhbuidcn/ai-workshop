@@ -2,7 +2,10 @@
 ## Owner duyệt (2026-11-26)
 Owner cho phép: copy `Profile 6` ("Văn Thượng") từ `~/.config/google-chrome` sang một thư mục riêng ngoài repo (ví dụ `~/.cache/pw-vanthuong`, quyền 700), rồi mở bản copy bằng Playwright (Chrome thật, `channel=chrome`, dùng `--user-data-dir` riêng, không phải thư mục mặc định). Chỉ để chat với ChatGPT. Không đưa bản copy vào repo/git, không ghi cookie ra log. Xong việc thì xoá bản copy. Nếu bản copy mất đăng nhập: dừng, báo owner.
 
-## Handoff (2026-11-26)
+## Handoff (2026-11-26, lần resume 4)
+- Đã copy `Profile 6` (bỏ cache) + `Local State` sang `~/.cache/pw-vanthuong`, mở bằng Playwright `channel=chrome`. ChatGPT hiện trang chưa đăng nhập ("Đăng nhập / Đăng ký miễn phí"): bản copy mất đăng nhập (cookie không giải mã được ngoài profile gốc). Theo quy định owner: dừng, báo owner. Đã xoá bản copy và file tạm.
+- Cần owner chọn: (b) tự chat bằng tay theo danh sách câu hỏi dưới, dán vào `chatgpt-follow-up.md`; hoặc (c) cho phép mở cửa sổ Playwright riêng để owner tự đăng nhập (mật khẩu/2FA), worker chạy lại.
+## Handoff cũ (2026-11-26)
 - Bị chặn ở bước 2: Chrome của owner vẫn đang chạy (pid 21047, mở ~7 giờ, `SingletonLock` còn) trên `~/.config/google-chrome`, nên không mở được profile "Văn Thượng" (= `Profile 6`) bằng Playwright. Không tắt Chrome của owner, không copy profile đăng nhập sang chỗ khác (tránh hỏng profile / dùng cookie ngoài ý owner).
 - Cần owner: đóng hẳn Chrome (kiểm tra `pgrep -a chrome` trống), rồi chạy lại worker. Playwright cũng chưa cài cho python; có sẵn `~/.cache/ms-playwright/chromium-1234`.
 - Lần resume thứ 2: Chrome pid 21047 vẫn chạy (mở 7h13), `SingletonLock` còn → vẫn bị chặn, không làm gì thêm.
