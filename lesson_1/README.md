@@ -7,7 +7,7 @@ Mục tiêu của khoá: có tư duy làm việc với AI (tư duy phản biện
 Học xong, mỗi người biết:
 
 - Tư duy phản biện: phản biện soi người khác, tư duy phản biện soi chính mình; 3 cấp độ; vượt qua "cái tôi phi lý".
-- AI là gì (phần mềm tự học từ ví dụ, trả lời bằng cách đoán chữ tiếp theo), vì sao có lúc sai, nên không tin câu trả lời đầu.
+- AI là gì (AI, LLM, model, ChatGPT khác nhau thế nào; trả lời bằng cách đoán chữ tiếp theo), vì sao có lúc sai, nên không tin câu trả lời đầu.
 - 5 nguyên tắc làm việc với AI.
 - Công thức C-T-R và khung 4D để giao việc cho AI.
 - Dùng Gemini miễn phí: cho đọc tài liệu, Gem, Chat/Canvas/Deep Research.

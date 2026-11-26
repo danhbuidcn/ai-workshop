@@ -8,10 +8,10 @@ Slide 10–12. Ví dụ "Good morning / 你好" (Ý 3) chỉ nói miệng, khôn
 Hiểu 1 câu: **AI tạo chữ bằng cách đoán chữ tiếp theo.** Vì đoán, nên có lúc sai.
 
 ## Ý 1 (slide 10): AI là gì, 4 từ hay gặp (giải thích cho học sinh lớp 5)
-- AI: chương trình máy tính tự học từ ví dụ (xem nhiều ảnh mèo thì tự nhận ra mèo), không ai viết sẵn từng quy tắc.
-- LLM (mô hình ngôn ngữ lớn): AI đã đọc hàng tỉ trang chữ, giỏi đoán chữ tiếp theo ("Con mèo đang ăn ___" → cá). Không tra cứu sự thật, viết câu nghe hợp lý nhất.
-- Model (mô hình): "bộ não" của AI sau khi học xong. Mỗi hãng một bộ não: GPT, Gemini, Claude.
-- Agent (tác nhân): AI không chỉ nói mà tự làm việc (nhờ "đặt lịch họp" → tự mở lịch, tìm giờ trống, đặt luôn).
+- AI: công nghệ giúp máy tính làm việc thường cần trí thông minh con người (nhận ra ảnh, hiểu chữ, dự đoán, viết nội dung). Ví dụ: Gmail lọc thư rác.
+- LLM (mô hình ngôn ngữ lớn): Loại AI học từ lượng chữ khổng lồ để nắm cách dùng từ, giỏi đoán chữ tiếp theo ("Con mèo đang ăn ___" → cá). Không tra cứu sự thật, viết câu nghe hợp lý nhất.
+- Model (mô hình): phần AI xử lý yêu cầu sau khi học xong. Mỗi hãng một model: GPT (OpenAI), Gemini (Google), Claude (Anthropic).
+- ChatGPT (ứng dụng): chỗ để trò chuyện với model GPT. Không phải "AI nói chung", không phải Agent. Agent để buổi 2.
 - Câu chốt: AI bắt chước rất giỏi, nhưng không biết mình đúng hay sai.
 
 ## Ý 3: AI đoán chữ tiếp theo (chỉ nói miệng, không có slide riêng)

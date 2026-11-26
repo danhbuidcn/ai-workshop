@@ -4,7 +4,7 @@ Slide 33: 1 slide, mục lục dạng bảng, mỗi dòng 1 phần (01 → 06), 
 
 ## Nhắc lại theo từng phần (lời nói, không có trên slide)
 - 01 Tư duy phản biện: phản biện soi người khác · tư duy phản biện soi chính mình · cấp 3 (ngoại hoá nội quan) là cao nhất · vượt "cái tôi phi lý".
-- 02 AI là gì: AI tự học từ nhiều ví dụ · đoán từng chữ tiếp theo · nghe hợp lý chưa chắc đúng → kiểm tra.
+- 02 AI là gì: AI, LLM, model, ChatGPT khác nhau · đoán từng chữ tiếp theo · nghe hợp lý chưa chắc đúng → kiểm tra.
 - 03 Bản đồ AI: ChatGPT, Gemini, Claude, Perplexity · cách hỏi quan trọng hơn chọn app.
 - 04 5 nguyên tắc: bạn mang bối cảnh · câu trả lời đầu là điểm khởi đầu (iterate) · Projects lưu kiến thức, Skills thực thi quy trình · giao việc lặp lại, giữ việc cần phán đoán · test before you trust.
 - 05 Cách giao việc: C-T-R (Context, Task, Rules) · Iteration · 4 năng lực (Delegation, Description, Discernment, Diligence).
