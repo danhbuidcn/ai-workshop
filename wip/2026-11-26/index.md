@@ -1,4 +1,5 @@
 # wip 2026-11-26
 | File | Trạng thái |
 |---|---|
+| [1_chatgpt-follow-up](1_chatgpt-follow-up.md) | 🔄 worker |
 | [0_chatgpt-review-fix-slides](0_chatgpt-review-fix-slides.md) | ⏸ xong, đã merge vào main, chờ owner duyệt đổi lớn + push |
