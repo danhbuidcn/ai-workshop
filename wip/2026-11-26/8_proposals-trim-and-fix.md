@@ -17,9 +17,12 @@ Owner (2026-11-26) trả lời 4 điểm sau khi đọc [proposals.md](proposals
 - Chỉ sửa `wip/2026-11-26/proposals.md`. Mục 1 giữ nguyên, các mục 4, 5, 6 không đụng. Không sửa `lesson_1/`.
 - Phong cách: giữ như hiện tại, đầu mục ngắn; mỗi mục không dài hơn mục 1 quá nhiều.
 ## Plan
-- [ ] Mục 2: bỏ "Hai loại AI"; rút còn khoảng 6 đầu mục, vẫn có: AI là gì, AI gồm những gì, ChatGPT/Gemini là gì, công cụ phổ biến, vì sao AI có thể sai, chốt
-- [ ] Mục 3: viết đúng 5 nguyên tắc bằng tiếng Việt như Context, mỗi nguyên tắc 1 dòng, không tiếng Anh; bỏ dòng thừa
-- [ ] Mục 7: đổi tên 6 bước theo ảnh (tiếng Anh kèm tiếng Việt)
-- [ ] Mục 8: tóm tắt 5 nguyên tắc đủ 5 ý bằng tiếng Việt, giữ các ý tóm tắt khác ngắn gọn
-- [ ] Kiểm tra: đủ 8 mục, mục 1/4/5/6 không đổi, mục 3 đủ 5 dòng, không "Hai loại AI"; ghi Kết quả, thêm dòng index
+- [x] Mục 2: bỏ "Hai loại AI"; rút còn khoảng 6 đầu mục, vẫn có: AI là gì, AI gồm những gì, ChatGPT/Gemini là gì, công cụ phổ biến, vì sao AI có thể sai, chốt
+- [x] Mục 3: viết đúng 5 nguyên tắc bằng tiếng Việt như Context, mỗi nguyên tắc 1 dòng, không tiếng Anh; bỏ dòng thừa
+- [x] Mục 7: đổi tên 6 bước theo ảnh (tiếng Anh kèm tiếng Việt)
+- [x] Mục 8: tóm tắt 5 nguyên tắc đủ 5 ý bằng tiếng Việt, giữ các ý tóm tắt khác ngắn gọn
+- [x] Kiểm tra: đủ 8 mục, mục 1/4/5/6 không đổi, mục 3 đủ 5 dòng, không "Hai loại AI"; ghi Kết quả, thêm dòng index
 ## Kết quả
+- Đã sửa [proposals.md](proposals.md): mục 2 còn 6 đầu mục (bỏ "Hai loại AI", gộp 2 dòng công cụ và 2 dòng "sai"); mục 3 viết lại 5 nguyên tắc tiếng Việt, bỏ chữ thừa; mục 7 đổi tên 6 bước theo ảnh (Input … Improve); mục 8 đủ 5 ý nguyên tắc.
+- Kiểm tra: 8 mục, mục 1/4/5/6 không đổi (git diff), mục 3 đủ 5 dòng, không còn "Hai loại AI".
+- Quyết định: mục 3 giữ dòng "5 nguyên tắc = 5 ngón tay" và "Ví dụ: cùng 1 việc, 2 cách hỏi". Không sửa `wip/index.md`.
