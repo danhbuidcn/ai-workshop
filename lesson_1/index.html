@@ -414,6 +414,17 @@
     #nav, #bar, #more, .copy { display: none !important; }
     * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   }
+  .pp .hand { gap: 12px; } .pp .hand .finger { width: 228px; font-size: 20px; line-height: 1.3; padding: 18px 14px; } .pp .hand .finger b { font-size: 46px; }
+  .pp .flow .st .n { font-size: 16px; font-weight: 500; color: #4b5563; margin-top: 4px; } .pp .flow .st { font-size: 19px; }
+  .pp #s4-tot p { font-size: 24px; margin: 12px 0; } .pp #s4-xau > p { font-size: 24px; } .pp #s5-khong .prompt.col, .pp #s5-co .prompt.col { font-size: 24px; padding-top: 48px; }
+  /* Mục 7: sơ đồ 6 bước dọc */
+  .flow6 { display: flex; flex-direction: column; align-items: center; gap: 0; }
+  .flow6 .s6 { text-align: center; line-height: 1.15; }
+  .flow6 .s6 b { display: block; font: 800 32px/1.1 var(--serif); }
+  .flow6 .s6 span { display: block; font-size: 20px; color: #6b7280; }
+  .flow6 .dn { font-size: 30px; font-weight: 800; line-height: 1; color: var(--pp-coral); margin: 3px 0; }
+  .pp .steps6 .card p { font-size: 16px; margin: 4px 0; }
+  .pp .steps6 .card .t { font-size: 19px; }
 </style>
 </head>
 <body>
@@ -448,14 +459,14 @@
   <span class="tag">MỞ ĐẦU</span>
   <h2>Bản đồ buổi học</h2>
   <div class="toc">
-    <div class="it"><span class="num">01</span><div><b>🧐 Tư duy phản biện</b><span class="d">Phản biện là gì ?</span></div></div>
-    <div class="it"><span class="num">05</span><div><b>✍️ Cách giao việc</b><span class="d">Công thức C-T-R, khung 4D</span></div></div>
+    <div class="it"><span class="num">01</span><div><b>🧐 Tư duy phản biện</b><span class="d">Tin vì có bằng chứng</span></div></div>
+    <div class="it"><span class="num">05</span><div><b>📚 Context Engineering</b><span class="d">Cho AI đủ bối cảnh</span></div></div>
     <div class="it"><span class="num">02</span><div><b>🧠 AI là gì</b><span class="d">Máy đoán chữ, vì sao có lúc sai</span></div></div>
-    <div class="it"><span class="num">06</span><div><b>📁 Dùng Gemini miễn phí</b><span class="d">Tài liệu, Gem, Canvas, Deep Research</span></div></div>
-    <div class="it"><span class="num">03</span><div><b>🗺️ Bản đồ AI</b><span class="d">4 cái tên hay gặp</span></div></div>
-    <div class="it"><span class="num">07</span><div><b>📌 Tổng kết</b><span class="d">Cả buổi trong 1 trang</span></div></div>
-    <div class="it"><span class="num">04</span><div><b>✋ 5 nguyên tắc</b><span class="d">5 ngón tay khi làm việc với AI</span></div></div>
-    <div class="it goal"><span class="num goal">08</span><div><b>🎯 Bài tập cuối</b><span class="d">Đoạn hướng dẫn mang về dùng</span></div></div>
+    <div class="it"><span class="num">06</span><div><b>📁 Demo: Gemini miễn phí</b><span class="d">Làm thật: gửi thư cho 3 học viên</span></div></div>
+    <div class="it"><span class="num">03</span><div><b>✋ 5 nguyên tắc</b><span class="d">5 ngón tay khi làm việc với AI</span></div></div>
+    <div class="it"><span class="num">07</span><div><b>🧭 Giải quyết vấn đề bằng AI</b><span class="d">6 bước từ yêu cầu đến kết quả</span></div></div>
+    <div class="it"><span class="num">04</span><div><b>✍️ Prompt Engineering</b><span class="d">Công thức C-T-R, 4 năng lực</span></div></div>
+    <div class="it goal"><span class="num goal">08</span><div><b>📌 Tổng kết</b><span class="d">Cả buổi trong 1 trang</span></div></div>
   </div>
 </section>
 
@@ -554,6 +565,17 @@
   <div class="chot">Tin vì <em>có bằng chứng</em>, không phải vì hợp ý mình hay hợp ý số đông.</div>
 </section>
 
+<section id="s1-ai" class="slide pp" data-s="1">
+  <span class="tag">1 · TƯ DUY PHẢN BIỆN</span>
+  <h2>Vì sao quan trọng khi làm việc với AI ?</h2>
+  <div class="grid g3 defs">
+    <div class="card"><b class="t">🗣️ AI nói rất trôi chảy</b><p>Câu nào cũng nghe chắc chắn, nên dễ tin ngay.</p></div>
+    <div class="card"><b class="t">❓ AI có thể sai</b><p>Và không tự biết mình sai. Người kiểm tra là bạn.</p></div>
+    <div class="card good"><b class="t">🛡️ Bạn chịu trách nhiệm</b><p>Dùng kết quả của AI thì hậu quả là của bạn.</p></div>
+  </div>
+  <div class="chot">Tin kết quả của AI vì <em>có bằng chứng</em>, không vì nó nghe hay.</div>
+</section>
+
 <!-- ===================== 2. AI LÀ GÌ ===================== -->
 <section class="slide pp" data-s="2">
   <span class="tag">2 · AI LÀ GÌ</span>
@@ -569,96 +591,64 @@
 
 <section id="s2-ai" class="slide pp" data-s="2">
   <span class="tag">2 · AI LÀ GÌ</span>
-  <h2 style="margin-bottom:12px">🧠 AI là gì?</h2>
-  <div class="grid g2 defs">
-    <div class="card">
-      <b class="t">🤖 AI (trí tuệ nhân tạo)</b>
-      <p>Công nghệ giúp máy tính làm việc thường cần trí thông minh con người: <b>nhận ra ảnh, hiểu chữ, dự đoán, viết nội dung</b>. Ví dụ: Gmail lọc thư rác.</p>
-    </div>
-    <div class="card">
-      <b class="t">📖 LLM (mô hình ngôn ngữ lớn)</b>
-      <p>Loại AI <b>học từ lượng chữ khổng lồ</b> để nắm cách người ta dùng từ, nên rất giỏi <b>đoán chữ tiếp theo</b>. Như trò điền chữ: "Con mèo đang ăn ___" → "cá".</p>
-    </div>
-    <div class="card">
-      <b class="t">🧩 Model (mô hình)</b>
-      <p>Phần AI xử lý yêu cầu của bạn sau khi học xong. Mỗi hãng có model riêng: <b>GPT</b> (OpenAI), <b>Gemini</b> (Google), <b>Claude</b> (Anthropic).</p>
-    </div>
-    <div class="card">
-      <b class="t">💬 ChatGPT (ứng dụng)</b>
-      <p>Là <b>ứng dụng</b> để bạn trò chuyện với model GPT. ChatGPT không phải "AI nói chung": nó là một sản phẩm dùng AI.</p>
-    </div>
+  <h2>AI là máy làm việc cần đầu óc người</h2>
+  <div class="grid g3 defs">
+    <div class="card"><span class="ic">📧</span><b class="t">Lọc thư rác</b><p>Gmail tự đoán thư nào là rác.</p></div>
+    <div class="card"><span class="ic">▶️</span><b class="t">Gợi ý video</b><p>YouTube đoán bạn thích xem gì.</p></div>
+    <div class="card"><span class="ic">🌐</span><b class="t">Dịch chữ</b><p>Máy đổi tiếng Anh sang tiếng Việt.</p></div>
   </div>
-  <div class="chot">AI <em>bắt chước rất giỏi</em>, nhưng không biết mình đúng hay sai.</div>
+</section>
+
+<section id="s2-gom" class="slide pp" data-s="2">
+  <span class="tag">2 · AI LÀ GÌ</span>
+  <h2>AI gồm những gì? <small>Từ lớn đến nhỏ</small></h2>
+  <div class="flow ai-flow">
+    <div class="st"><span class="ic">🤖</span>AI<br><span class="n">máy làm việc cần đầu óc người</span></div><span class="to">➜</span>
+    <div class="st"><span class="ic">📊</span>Máy tự học<br><span class="n">học từ dữ liệu</span></div><span class="to">➜</span>
+    <div class="st"><span class="ic">📖</span>Mô hình ngôn ngữ lớn<br><span class="n">đọc rất nhiều chữ, đoán chữ tiếp theo</span></div><span class="to">➜</span>
+    <div class="st goal"><span class="ic">💬</span>Ứng dụng<br><span class="n">để bạn trò chuyện</span></div>
+  </div>
+</section>
+
+<section id="s2-app" class="slide pp" data-s="2">
+  <span class="tag">2 · AI LÀ GÌ</span>
+  <h2>ChatGPT, Gemini là ứng dụng; bên trong là mô hình</h2>
+  <div class="grid g2 defs">
+    <div class="card"><b class="t">📱 Ứng dụng = cái vỏ</b><p>Chỗ bạn gõ câu hỏi. Ví dụ: ChatGPT, Gemini.</p></div>
+    <div class="card good"><b class="t">⚙️ Mô hình = bộ xử lý</b><p>Phần bên trong, làm ra câu trả lời.</p></div>
+  </div>
+  <div class="chot">Như điện thoại: <em>ứng dụng là vỏ</em>, <em>mô hình là bộ xử lý</em>.</div>
+</section>
+
+<section id="s2-tool" class="slide pp" data-s="2">
+  <span class="tag">2 · AI LÀ GÌ</span>
+  <h2>Công cụ phổ biến</h2>
+  <div class="grid g4 defs">
+    <div class="card"><span class="ic">💬</span><b class="t">ChatGPT</b><p>OpenAI</p></div>
+    <div class="card"><span class="ic">🔵</span><b class="t">Gemini</b><p>Google</p></div>
+    <div class="card"><span class="ic">✍️</span><b class="t">Claude</b><p>Anthropic</p></div>
+    <div class="card"><span class="ic">🔎</span><b class="t">Perplexity</b><p>Tìm tin, ghi rõ nguồn</p></div>
+  </div>
+  <div class="chot">Cách dùng giống nhau. <em>Chọn 1–2 cái</em> cho quen tay.</div>
 </section>
 
 <section id="s2-sai" class="slide pp" data-s="2">
   <span class="tag">2 · AI LÀ GÌ</span>
-  <h2>Vì đoán, nên có thể sai</h2>
-  <p class="ai-how" style="margin:0 0 12px">AI viết câu <b>nghe hợp lý nhất</b>, không chắc là câu <b>đúng nhất</b>.</p>
-  <p class="ai-def" style="margin:0 0 18px"><b>Hallucination (ảo giác)</b>: AI <b>bịa ra điều không có thật</b> mà vẫn nói rất tự tin. Như bạn học sinh quên bài nhưng vẫn trả lời chắc nịch cho khỏi bị điểm kém. Ví dụ: bạn nhờ "cho mình 3 bài báo nói về tư duy phản biện", AI đưa đủ tên bài, tên tác giả, năm xuất bản nghe rất thật, nhưng bạn tìm trên mạng thì <b>không có bài nào</b>.</p>
+  <h2>AI đoán chữ nghe hợp lý nhất, không phải chữ đúng nhất</h2>
+  <p class="ai-def" style="margin:0 0 18px"><b>Ví dụ:</b> bạn nhờ "cho mình 3 bài báo nói về tư duy phản biện". AI đưa đủ tên bài, tên tác giả, năm xuất bản nghe rất thật, nhưng bạn tìm trên mạng thì <b>không có bài nào</b>.</p>
   <div class="grid g2 defs">
     <div class="card bad"><b class="t">❌ Không nên</b><p>"AI viết vậy chắc đúng, gửi luôn."</p></div>
     <div class="card good"><b class="t">✅ Nên</b><p>"AI viết vậy dựa vào đâu? Kiểm tra lại rồi mới gửi."</p></div>
   </div>
-  <div class="chot">AI nói trôi chảy, nhưng <em>không tự kiểm tra lại</em>.</div>
-</section>
-
-<section id="s2-2loai" class="slide pp" data-s="2">
-  <span class="tag">2 · AI LÀ GÌ</span>
-  <h2>2 loại AI</h2>
-  <div class="icgrid duo" style="--n:2">
-    <div class="it side"><div class="icn sm pink">🔮</div><b class="t">AI dự đoán</b>
-      <ul class="dot">
-        <li>Đoán điều sắp xảy ra, phân loại</li>
-        <li>Ví dụ: Gmail lọc thư rác</li>
-        <li>Ví dụ: YouTube gợi ý video</li>
-        <li>Có từ lâu, chạy ngầm</li>
-      </ul></div>
-    <div class="it main"><div class="icn lg">✨</div><b class="t">AI tạo nội dung</b>
-      <ul class="dot big">
-        <li>Viết, vẽ, nói ra thứ mới</li>
-        <li>Ví dụ: ChatGPT viết thư, Gemini soạn giáo án</li>
-        <li>Mới nổi từ 2022</li>
-        <li><b>Mình trò chuyện trực tiếp</b></li>
-      </ul></div>
-  </div>
-</section>
-
-<!-- ===================== 2. BẢN ĐỒ AI ===================== -->
-<section class="slide pp" data-s="3">
-  <span class="tag">3 · BẢN ĐỒ AI</span>
-  <div class="opener">
-    <div>
-      <div class="secno"><span class="num">03</span><span class="of">PHẦN 3 / 8</span></div>
-      <h2>Bản đồ AI</h2>
-      <p class="sub">4 cái tên hay gặp, mỗi cái mạnh ở đâu.</p>
-    </div>
-    <div class="hero" aria-hidden="true"><span class="ring"></span><span class="b b1">🗺</span><span class="b b2">💬</span><span class="b b3">🔎</span></div>
-  </div>
-</section>
-
-<section id="s3-bando" class="slide pp" data-s="3">
-  <span class="tag">3 · BẢN ĐỒ AI</span>
-  <h2>🗺️ 4 cái tên hay gặp</h2>
-  <div class="foldrow" data-one style="--n:4">
-    <div class="fold cardf"><button type="button" class="fold-h"><span class="fic">💬</span><b class="ft">ChatGPT</b><span class="ls"><span>Dùng khi: hỏi nhanh, viết thư</span><span>Mạnh: đa năng, phổ biến nhất</span></span></button>
-      <div class="fold-b"><ul class="dot"><li>Hãng: OpenAI</li><li>Vào: chatgpt.com</li></ul></div></div>
-    <div class="fold cardf"><button type="button" class="fold-h"><span class="fic">🔵</span><b class="ft">Gemini</b><span class="ls"><span>Dùng khi: làm với Gmail, Drive</span><span>Mạnh: gắn với đồ Google</span></span></button>
-      <div class="fold-b"><ul class="dot"><li>Hãng: Google</li><li>Vào: gemini.google.com</li><li>Kết nối được Gmail, Drive nếu bạn cấp quyền</li></ul></div></div>
-    <div class="fold cardf"><button type="button" class="fold-h"><span class="fic">✍️</span><b class="ft">Claude</b><span class="ls"><span>Dùng khi: viết, đọc tài liệu dài</span><span>Mạnh: giọng tự nhiên, <b>lập trình</b></span></span></button>
-      <div class="fold-b"><ul class="dot"><li>Hãng: Anthropic</li><li>Vào: claude.ai</li></ul></div></div>
-    <div class="fold cardf"><button type="button" class="fold-h"><span class="fic">🔎</span><b class="ft">Perplexity</b><span class="ls"><span>Dùng khi: cần thông tin mới</span><span>Mạnh: ghi rõ nguồn</span></span></button>
-      <div class="fold-b"><ul class="dot"><li>Tìm trên mạng rồi tóm tắt</li><li>Vào: perplexity.ai</li></ul></div></div>
-  </div>
-  <div class="chot"><em>Cách hỏi</em> quan trọng hơn <em>chọn app</em>.<small>Buổi này chỉ dùng phần trò chuyện. Chọn 1–2 cái, dùng cho quen tay.</small></div>
+  <div class="chot">AI <em>bắt chước rất giỏi</em>, nhưng không biết mình đúng hay sai.</div>
 </section>
 
 <!-- ===================== 3. 5 NGUYÊN TẮC ===================== -->
-<section class="slide pp" data-s="4">
-  <span class="tag">4 · 5 NGUYÊN TẮC</span>
+<section class="slide pp" data-s="3">
+  <span class="tag">3 · 5 NGUYÊN TẮC</span>
   <div class="opener">
     <div>
-      <div class="secno"><span class="num">04</span><span class="of">PHẦN 4 / 8</span></div>
+      <div class="secno"><span class="num">03</span><span class="of">PHẦN 3 / 8</span></div>
       <h2>5 nguyên tắc</h2>
       <p class="sub">5 nguyên tắc dùng được cho mọi AI.</p>
     </div>
@@ -666,77 +656,20 @@
   </div>
 </section>
 
-<section id="s4-ngon" class="slide pp" data-s="4">
-  <span class="tag">4 · 5 NGUYÊN TẮC</span>
-  <h2>✋ 5 nguyên tắc = 5 ngón tay <small>Có 5 nguyên tắc sẽ lặp lại nhiều lần.</small></h2>
+<section id="s3-ngon" class="slide pp" data-s="3">
+  <span class="tag">3 · 5 NGUYÊN TẮC</span>
+  <h2>✋ 5 nguyên tắc = 5 ngón tay <small>5 điều sẽ lặp lại nhiều lần.</small></h2>
   <div class="hand">
-    <div class="finger" style="height:230px"><b>1</b>"Claude bring intelligence. You bring context and expertise."</div>
-    <div class="finger" style="height:260px"><b>2</b>"First response is a starting point, not a final answer."</div>
-    <div class="finger" style="height:280px"><b>3</b>"Projects store knowledge. Skills perform tasks."</div>
-    <div class="finger" style="height:260px"><b>4</b>"Delegate what's repeatable. Keep what needs judgment."</div>
-    <div class="finger" style="height:240px"><b>5</b>"Test before you trust. Trust but keep verifying."</div>
+    <div class="finger" style="min-height:280px"><b>1</b>AI giỏi viết và suy luận. Bối cảnh công việc chỉ bạn biết, nên bạn phải nói cho AI.</div>
+    <div class="finger" style="min-height:230px"><b>2</b>Câu trả lời đầu tiên chỉ là bản nháp, chưa phải bản cuối.</div>
+    <div class="finger" style="min-height:260px"><b>3</b>Chỗ chứa tài liệu và chỗ chỉ cách làm việc là hai thứ khác nhau.</div>
+    <div class="finger" style="min-height:240px"><b>4</b>Việc lặp lại thì giao AI. Việc cần phán đoán thì bạn giữ.</div>
+    <div class="finger" style="min-height:220px"><b>5</b>Thử trước khi tin. Tin rồi vẫn kiểm tra tiếp.</div>
   </div>
-  <p class="cap" style="text-align:center;margin-top:14px">Nguồn: khoá Claude 101 (Anthropic). Dùng được cho mọi AI.</p>
 </section>
 
-<section id="s4-1" class="slide pp" data-s="4">
-  <span class="tag">4 · NGUYÊN TẮC 1</span>
-  <div class="fprog"><span class="on">1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
-  <h2 class="eng">1. "Claude bring intelligence. You bring context and expertise."</h2>
-  <ul class="dot big pr5">
-    <li>AI có khả năng reasoning, viết, research.</li>
-    <li>Nhưng bối cảnh của công việc — team đang ở đâu, khách hàng này đặc biệt thế nào, quyết định tháng trước vì lý do gì — chỉ có bạn biết.</li>
-    <li>Claude chỉ giỏi khi bạn đưa đủ context.</li>
-    <li>Prompt rỗng → output rỗng.</li>
-  </ul>
-</section>
-
-<section id="s4-2" class="slide pp" data-s="4">
-  <span class="tag">4 · NGUYÊN TẮC 2</span>
-  <div class="fprog"><span>1</span><span class="on">2</span><span>3</span><span>4</span><span>5</span></div>
-  <h2 class="eng">2. "First response is a starting point, not a final answer."</h2>
-  <ul class="dot big pr5">
-    <li>Người mới hay nhìn response đầu tiên, không ưng → bỏ đi viết lại từ đầu.</li>
-    <li>Người thạo sẽ iterate: "bớt formal hơn", "rút thành 3 bullet", "đổi góc nhìn sang khách hàng".</li>
-    <li>Iteration là feature, không phải bug.</li>
-  </ul>
-</section>
-
-<section id="s4-3" class="slide pp" data-s="4">
-  <span class="tag">4 · NGUYÊN TẮC 3</span>
-  <div class="fprog"><span>1</span><span>2</span><span class="on">3</span><span>4</span><span>5</span></div>
-  <h2 class="eng">3. "Projects store knowledge. Skills perform tasks."</h2>
-  <ul class="dot big pr5">
-    <li>Hai feature hay bị nhầm. Project = kho kiến thức (brand guide, past projects, references).</li>
-    <li>Skill = cỗ máy quy trình (template viết blog, checklist compliance, flow phân tích data).</li>
-    <li>Dùng cùng nhau, không thay thế.</li>
-  </ul>
-</section>
-
-<section id="s4-4" class="slide pp" data-s="4">
-  <span class="tag">4 · NGUYÊN TẮC 4</span>
-  <div class="fprog"><span>1</span><span>2</span><span>3</span><span class="on">4</span><span>5</span></div>
-  <h2 class="eng">4. "Delegate what's repeatable. Keep what needs judgment."</h2>
-  <ul class="dot big pr5">
-    <li>AI rất giỏi những việc có pattern: format, tổng hợp, phân loại, first draft.</li>
-    <li>AI không nên — và bạn không nên — giao cho AI những quyết định cần trách nhiệm: chiến lược, hire/fire, giá trị đạo đức.</li>
-    <li>Rule of thumb: nếu bạn sai ai sẽ chịu trách nhiệm, người đó phải review trước khi ship.</li>
-  </ul>
-</section>
-
-<section id="s4-5" class="slide pp" data-s="4">
-  <span class="tag">4 · NGUYÊN TẮC 5</span>
-  <div class="fprog"><span>1</span><span>2</span><span>3</span><span>4</span><span class="on">5</span></div>
-  <h2 class="eng">5. "Test before you trust. Trust but keep verifying."</h2>
-  <ul class="dot big pr5">
-    <li>AI có thể tự tin sai (hallucination).</li>
-    <li>Trước khi giao việc quan trọng cho Claude, chạy "delegation-diligence loop": lấy 1 task bạn đã làm rồi, xem Claude có reproduce kết quả đúng không.</li>
-    <li>Sau khi validate, vẫn check sanity ở mỗi output mới.</li>
-  </ul>
-</section>
-
-<section id="s4-vidu" class="slide pp" data-s="4">
-  <span class="tag">4 · 5 NGUYÊN TẮC</span>
+<section id="s3-vidu" class="slide pp" data-s="3">
+  <span class="tag">3 · 5 NGUYÊN TẮC</span>
   <h2>Ví dụ: cùng 1 việc, 2 cách hỏi</h2>
   <div class="grid g2 defs ex2">
     <div class="card bad"><b class="t">❌ Không nên</b>
@@ -748,39 +681,112 @@
   </div>
 </section>
 
-<!-- ===================== 5. GIAO VIỆC ===================== -->
-<section class="slide pp" data-s="5">
-  <span class="tag">5 · GIAO VIỆC</span>
+<!-- ===================== 4. PROMPT ===================== -->
+<section class="slide pp" data-s="4">
+  <span class="tag">4 · PROMPT</span>
   <div class="opener">
     <div>
-      <div class="secno"><span class="num">05</span><span class="of">PHẦN 5 / 8</span></div>
-      <h2>Cách giao việc</h2>
-      <p class="sub">Công thức C-T-R và 4 năng lực.</p>
+      <div class="secno"><span class="num">04</span><span class="of">PHẦN 4 / 8</span></div>
+      <h2>Prompt Engineering</h2>
+      <p class="sub">Cách viết câu giao việc cho AI.</p>
     </div>
     <div class="hero" aria-hidden="true"><span class="ring"></span><span class="b b1">✍️</span><span class="b b2">🧭</span><span class="b b3">🗣️</span></div>
   </div>
 </section>
 
-<section id="s5-ctr" class="slide pp" data-s="5">
-  <span class="tag">5 · GIAO VIỆC</span>
-  <h2>Công thức C-T-R <small>Dùng để viết prompt</small></h2>
+<section id="s4-ctr" class="slide pp" data-s="4">
+  <span class="tag">4 · PROMPT</span>
+  <h2>Prompt là câu bạn viết để giao việc cho AI <small>Công thức C-T-R</small></h2>
   <div class="grid g3 defs ctr">
     <div class="card"><b class="t"><span class="pp2">C</span> Context</b><p>Bối cảnh: bạn là ai, cho ai, tình huống gì.</p></div>
     <div class="card"><b class="t"><span class="pp3">T</span> Task</b><p>Việc cần làm: 1 việc rõ ràng.</p></div>
     <div class="card"><b class="t"><span class="pp4">R</span> Rules</b><p>Quy tắc: dài bao nhiêu, dạng gì, giọng gì.</p></div>
   </div>
-  <div class="chot"><em>Iteration</em> là chìa khoá: phản hồi cụ thể để điều chỉnh kết quả.</div>
 </section>
 
-<section id="s5-4nl" class="slide pp" data-s="5">
-  <span class="tag">5 · GIAO VIỆC</span>
+<section id="s4-xau" class="slide pp" data-s="4">
+  <span class="tag">4 · PROMPT</span>
+  <h2>Ví dụ xấu: AI phải tự đoán</h2>
+  <div class="card bad"><b class="t">❌ Prompt xấu</b><p class="big sm">"Viết thông báo cho phụ huynh về buổi họp lớp."</p></div>
+  <p style="margin-top:16px"><b>AI không biết:</b> lớp nào? họp lúc nào, ở đâu? giọng thế nào? dài bao nhiêu?</p>
+</section>
+
+<section id="s4-tot" class="slide pp" data-s="4">
+  <span class="tag">4 · PROMPT</span>
+  <h2>Ví dụ tốt: đủ bối cảnh, việc rõ, quy tắc rõ</h2>
+  <div class="card good">
+    <p><span class="pp2"><b>Context:</b> Tôi là giáo viên chủ nhiệm lớp 7A, 35 học sinh. Họp phụ huynh cuối học kỳ 1, 19h thứ Sáu tuần này, phòng 204.</span></p>
+    <p><span class="pp3"><b>Task:</b> Viết thông báo mời phụ huynh đi họp.</span></p>
+    <p><span class="pp4"><b>Rules:</b> Dưới 60 chữ, giọng thân thiện, có giờ, ngày, phòng. Thiếu thông tin thì hỏi tôi trước.</span></p>
+  </div>
+</section>
+
+<section id="s4-sua" class="slide pp" data-s="4">
+  <span class="tag">4 · PROMPT</span>
+  <h2>Sửa từng bước: nhận xét cụ thể để AI sửa tiếp</h2>
+  <div class="grid g2 defs ex2">
+    <div class="card bad"><b class="t">❌ Nhận xét chung</b><p>"Viết lại đi."</p></div>
+    <div class="card good"><b class="t">✅ Nhận xét cụ thể</b><p>"Giọng thân thiện hơn, rút còn 40 chữ, thêm dòng nhắc mang sổ liên lạc."</p></div>
+  </div>
+  <div class="chot">Bản đầu chỉ là bản nháp. <em>Nhận xét cụ thể</em> thì AI sửa đúng chỗ.</div>
+</section>
+
+<section id="s4-4nl" class="slide pp" data-s="4">
+  <span class="tag">4 · PROMPT</span>
   <h2>4 năng lực cốt lõi khi làm việc với AI</h2>
   <div class="grid g2 defs d4">
-    <div class="card"><b class="t">🧭 Delegation</b><p>Quyết định việc nào giao AI, việc nào giữ cho người.</p></div>
-    <div class="card"><b class="t">🗣️ Description</b><p>Giao tiếp hiệu quả với AI (= công thức C-T-R).</p></div>
-    <div class="card"><b class="t">🔍 Discernment</b><p>Đánh giá quality, accuracy, appropriateness của output.</p></div>
-    <div class="card"><b class="t">🛡️ Diligence</b><p>Dùng AI có trách nhiệm, transparent, accountable.</p></div>
+    <div class="card"><b class="t">🧭 Giao việc đúng</b><p>Việc nào giao AI, việc nào người giữ.</p></div>
+    <div class="card"><b class="t">🗣️ Mô tả rõ</b><p>Nói với AI cho hiệu quả, chính là công thức C-T-R.</p></div>
+    <div class="card"><b class="t">🔍 Đánh giá</b><p>Xét chất lượng, độ đúng, độ phù hợp của kết quả.</p></div>
+    <div class="card"><b class="t">🛡️ Có trách nhiệm</b><p>Dùng AI cẩn thận, minh bạch, tự chịu trách nhiệm.</p></div>
   </div>
+</section>
+
+<!-- ===================== 5. CONTEXT ===================== -->
+<section class="slide pp" data-s="5">
+  <span class="tag">5 · CONTEXT</span>
+  <div class="opener">
+    <div>
+      <div class="secno"><span class="num">05</span><span class="of">PHẦN 5 / 8</span></div>
+      <h2>Context Engineering</h2>
+      <p class="sub">Cho AI đủ bối cảnh để làm đúng việc.</p>
+    </div>
+    <div class="hero" aria-hidden="true"><span class="ring"></span><span class="b b1">📚</span><span class="b b2">🎭</span><span class="b b3">🧩</span></div>
+  </div>
+</section>
+
+<section id="s5-la" class="slide pp" data-s="5">
+  <span class="tag">5 · CONTEXT</span>
+  <h2>Context (bối cảnh) là thông tin AI cần biết để làm đúng việc</h2>
+  <div class="grid g3 defs">
+    <div class="card"><span class="ic">📄</span><b class="t">Tài liệu</b><p>Thứ AI cần đọc.</p></div>
+    <div class="card"><span class="ic">📝</span><b class="t">Chỉ dẫn cách làm</b><p>Cách bạn muốn AI làm việc.</p></div>
+    <div class="card"><span class="ic">❓</span><b class="t">Câu hỏi lúc này</b><p>Việc cần làm ngay bây giờ.</p></div>
+  </div>
+</section>
+
+<section id="s5-khong" class="slide pp" data-s="5">
+  <span class="tag">5 · CONTEXT</span>
+  <h2>Không có bối cảnh: AI dịch trơn, sai cách xưng hô</h2>
+  <div class="prompt col" data-ai="off">Dịch 本宫不会放过你 sang tiếng Việt.</div>
+  <div class="card bad" style="margin-top:18px"><b class="t">❌ AI dịch</b><p class="big sm">"Tôi sẽ không tha cho bạn."</p></div>
+</section>
+
+<section id="s5-co" class="slide pp" data-s="5">
+  <span class="tag">5 · CONTEXT</span>
+  <h2>Thêm bối cảnh: AI dịch đúng giọng</h2>
+  <div class="prompt col" data-ai="off">Dịch 本宫不会放过你 sang tiếng Việt.
+Bối cảnh: người nói là phi tần, nói với cung nữ, đang giận. Cảnh hoàng cung.</div>
+  <div class="card good" style="margin-top:18px"><b class="t">✅ AI dịch</b><p class="big sm">"Bản cung sẽ không tha cho ngươi!"</p></div>
+</section>
+
+<section id="s5-hoi" class="slide pp" data-s="5">
+  <span class="tag">5 · CONTEXT</span>
+  <h2>Câu hỏi cho cả lớp</h2>
+  <p class="big sm">Phi tần nói với Hoàng đế, có dùng "bản cung" không?</p>
+  <div style="text-align:center"><button type="button" class="vdbtn">👆 Bấm xem đáp án</button>
+  <p class="vd"><b>Không.</b> Nói với Hoàng đế, phi tần xưng "thần thiếp". Người nghe khác, cách xưng hô khác.</p></div>
+  <div class="chot">Cùng một câu, thêm bối cảnh thì <em>kết quả khác hẳn</em>.</div>
 </section>
 
 <!-- ===================== 6. GEMINI MIỄN PHÍ ===================== -->
@@ -897,66 +903,74 @@ Thiếu thông tin thì hỏi lại, không tự bịa.</div>
   <div class="chot">AI soạn <em>nhanh</em>. Người gửi chịu trách nhiệm là <em>bạn</em>.</div>
 </section>
 
-<!-- ===================== 6. TỔNG KẾT ===================== -->
+<!-- ===================== 7. GIẢI QUYẾT VẤN ĐỀ ===================== -->
 <section class="slide pp" data-s="7">
-  <span class="tag">7 · TỔNG KẾT</span>
-  <h2 style="font-size:40px;margin-bottom:8px">07 · Tổng kết</h2>
+  <span class="tag">7 · GIẢI QUYẾT VẤN ĐỀ</span>
+  <div class="opener">
+    <div>
+      <div class="secno"><span class="num">07</span><span class="of">PHẦN 7 / 8</span></div>
+      <h2>Tư duy giải quyết vấn đề bằng AI</h2>
+      <p class="sub">6 bước từ nhận yêu cầu đến điều chỉnh.</p>
+    </div>
+    <div class="hero" aria-hidden="true"><span class="ring"></span><span class="b b1">🧭</span><span class="b b2">🪜</span><span class="b b3">🔁</span></div>
+  </div>
+</section>
+
+<section id="s7-6buoc" class="slide pp" data-s="7">
+  <span class="tag">7 · GIẢI QUYẾT VẤN ĐỀ</span>
+  <h2 style="margin-bottom:10px">Giải quyết vấn đề bằng AI: 6 bước</h2>
+  <div class="flow6">
+    <div class="s6"><b>Input</b><span>Nhận yêu cầu</span></div>
+    <div class="dn">↓</div>
+    <div class="s6"><b>Understand</b><span>Hiểu vấn đề</span></div>
+    <div class="dn">↓</div>
+    <div class="s6"><b>Plan</b><span>Lập kế hoạch</span></div>
+    <div class="dn">↓</div>
+    <div class="s6"><b>Execute</b><span>Thực hiện bằng AI và công cụ</span></div>
+    <div class="dn">↓</div>
+    <div class="s6"><b>Review</b><span>Kiểm tra kết quả</span></div>
+    <div class="dn">↓</div>
+    <div class="s6"><b>Improve</b><span>Điều chỉnh</span></div>
+  </div>
+</section>
+
+<section id="s7-vidu" class="slide pp" data-s="7">
+  <span class="tag">7 · GIẢI QUYẾT VẤN ĐỀ</span>
+  <h2 style="margin-bottom:12px">6 bước, như nấu một bữa cơm</h2>
+  <div class="grid g3 defs steps6">
+    <div class="card"><b class="t"><span class="num sm">1</span> Nhận yêu cầu</b><p>Nói rõ việc cần làm và thông tin đang có.</p><p class="muted">Như đưa đề bài cho người giúp việc.</p></div>
+    <div class="card"><b class="t"><span class="num sm">2</span> Hiểu vấn đề</b><p>Làm rõ mình muốn gì. Chưa rõ thì nhờ AI hỏi ngược.</p><p class="muted">Như hỏi lại "ý chị là sao?".</p></div>
+    <div class="card"><b class="t"><span class="num sm">3</span> Lập kế hoạch</b><p>Chia việc thành các bước nhỏ.</p><p class="muted">Như viết danh sách đi chợ.</p></div>
+    <div class="card"><b class="t"><span class="num sm">4</span> Thực hiện bằng AI và công cụ</b><p>Nhờ AI làm từng bước.</p><p class="muted">Như nấu từng món theo danh sách.</p></div>
+    <div class="card"><b class="t"><span class="num sm">5</span> Kiểm tra kết quả</b><p>Xem kết quả có đúng ý không.</p><p class="muted">Như nếm món trước khi dọn.</p></div>
+    <div class="card"><b class="t"><span class="num sm">6</span> Điều chỉnh</b><p>Sửa và thử lại đến khi dùng được.</p><p class="muted">Như nêm lại cho vừa miệng.</p></div>
+  </div>
+</section>
+
+<!-- ===================== 8. TỔNG KẾT ===================== -->
+<section class="slide pp" data-s="8">
+  <span class="tag">8 · TỔNG KẾT</span>
+  <h2 style="font-size:40px;margin-bottom:8px">08 · Tổng kết</h2>
   <div class="recap">
   <div class="rtiles">
     <a class="rt on" data-k="1" href="#" role="button"><span class="num">01</span><span class="tt">Tư duy phản biện</span><span class="ch">›</span></a>
     <a class="rt" data-k="2" href="#" role="button"><span class="num">02</span><span class="tt">AI là gì</span><span class="ch">›</span></a>
-    <a class="rt" data-k="3" href="#" role="button"><span class="num">03</span><span class="tt">Bản đồ AI</span><span class="ch">›</span></a>
-    <a class="rt" data-k="4" href="#" role="button"><span class="num">04</span><span class="tt">5 nguyên tắc</span><span class="ch">›</span></a>
-    <a class="rt" data-k="5" href="#" role="button"><span class="num">05</span><span class="tt">Cách giao việc</span><span class="ch">›</span></a>
-    <div class="rt six"><a class="rg" data-go="6" href="#"><span class="num">06</span><span class="tt">Gemini miễn phí</span></a><span class="rd"><a data-to="s6-b2" href="#">Dùng Google Drive + Gemini để có kho kiến thức riêng cho AI</a></span><span class="rd"><a data-to="s6-b4" href="#">Dùng Gemini để soạn thư cho 3 học viên, đọc kỹ rồi mới bấm Gửi</a></span></div>
+    <a class="rt" data-k="3" href="#" role="button"><span class="num">03</span><span class="tt">5 nguyên tắc</span><span class="ch">›</span></a>
+    <a class="rt" data-k="4" href="#" role="button"><span class="num">04</span><span class="tt">Prompt Engineering</span><span class="ch">›</span></a>
+    <a class="rt" data-k="5" href="#" role="button"><span class="num">05</span><span class="tt">Context Engineering</span><span class="ch">›</span></a>
+    <a class="rt" data-k="6" href="#" role="button"><span class="num">06</span><span class="tt">Gemini miễn phí</span><span class="ch">›</span></a>
+    <a class="rt" data-k="7" href="#" role="button"><span class="num">07</span><span class="tt">Giải quyết vấn đề</span><span class="ch">›</span></a>
   </div>
   <div class="rpanel">
-    <ul class="dot rp on" data-k="1"><li><a data-to="s1-phanbien" href="#">Phản biện là gì ?</a></li><li><a data-to="s1-capdo" href="#">3 cấp độ tư duy: Không có nội quan, Nội quan có chọn lọc, Ngoại hoá nội quan</a></li><li><a data-to="s1-taisao" href="#">Tại sao phải phát triển tư duy phản biện ?</a></li><li><a data-to="s1-caitoi" href="#">Mục tiêu: vượt qua "cái tôi phi lý"</a></li></ul>
-    <ul class="dot rp" data-k="2"><li><a data-to="s2-ai" href="#">AI là gì: AI, LLM, model, ChatGPT; đoán từng chữ tiếp theo</a></li><li><a data-to="s2-sai" href="#">Vì đoán, nên có thể sai</a></li><li><a data-to="s2-2loai" href="#">2 loại AI: AI dự đoán, AI tạo nội dung</a></li></ul>
-    <ul class="dot rp" data-k="3"><li><a data-to="s3-bando" href="#">4 cái tên hay gặp: ChatGPT, Gemini, Claude, Perplexity</a></li></ul>
-    <ul class="dot rp" data-k="4"><li><a data-to="s4-ngon" href="#">5 nguyên tắc = 5 ngón tay</a></li><li><a data-to="s4-1" href="#">Claude bring intelligence. You bring context and expertise.</a></li><li><a data-to="s4-2" href="#">First response is a starting point, not a final answer.</a></li><li><a data-to="s4-3" href="#">Projects store knowledge. Skills perform tasks.</a></li><li><a data-to="s4-4" href="#">Delegate what's repeatable. Keep what needs judgment.</a></li><li><a data-to="s4-5" href="#">Test before you trust. Trust but keep verifying.</a></li><li><a data-to="s4-vidu" href="#">Ví dụ: cùng 1 việc, 2 cách hỏi</a></li></ul>
-    <ul class="dot rp" data-k="5"><li><a data-to="s5-ctr" href="#">Công thức C-T-R: Context, Task, Rules</a></li><li><a data-to="s5-4nl" href="#">4 năng lực: Delegation, Description, Discernment, Diligence</a></li></ul>
+    <ul class="dot rp on" data-k="1"><li><a data-to="s1-phanbien" href="#">Phản biện là gì ?</a></li><li><a data-to="s1-capdo" href="#">3 cấp độ tư duy</a></li><li><a data-to="s1-caitoi" href="#">Mục tiêu: vượt qua "cái tôi phi lý"</a></li><li><a data-to="s1-ai" href="#">Tin vì có bằng chứng, luôn kiểm tra kết quả của AI</a></li></ul>
+    <ul class="dot rp" data-k="2"><li><a data-to="s2-gom" href="#">AI là máy đoán chữ giỏi</a></li><li><a data-to="s2-sai" href="#">Nhưng có thể sai, vì AI không biết mình đúng hay sai</a></li></ul>
+    <ul class="dot rp" data-k="3"><li><a data-to="s3-ngon" href="#">Nói bối cảnh cho AI</a></li><li><a data-to="s3-ngon" href="#">Câu trả lời đầu là bản nháp</a></li><li><a data-to="s3-ngon" href="#">Tài liệu và cách làm việc là hai thứ khác nhau</a></li><li><a data-to="s3-ngon" href="#">Việc lặp lại giao AI, việc cần phán đoán bạn giữ</a></li><li><a data-to="s3-ngon" href="#">Thử trước khi tin, tin rồi vẫn kiểm tra</a></li></ul>
+    <ul class="dot rp" data-k="4"><li><a data-to="s4-ctr" href="#">Công thức C-T-R: Context, Task, Rules</a></li><li><a data-to="s4-4nl" href="#">4 năng lực: giao việc đúng, mô tả rõ, đánh giá, có trách nhiệm</a></li></ul>
+    <ul class="dot rp" data-k="5"><li><a data-to="s5-la" href="#">Context: tài liệu, chỉ dẫn, câu hỏi lúc này</a></li><li><a data-to="s5-co" href="#">Cho AI đủ bối cảnh thì kết quả tốt hơn</a></li></ul>
+    <ul class="dot rp" data-k="6"><li><a data-to="s6-b2" href="#">Dùng Google Drive + Gemini để có kho kiến thức riêng cho AI</a></li><li><a data-to="s6-b4" href="#">Soạn thư cho 3 học viên, đọc kỹ rồi mới bấm Gửi</a></li></ul>
+    <ul class="dot rp" data-k="7"><li><a data-to="s7-6buoc" href="#">6 bước: Nhận yêu cầu → Hiểu vấn đề → Lập kế hoạch → Thực hiện → Kiểm tra → Điều chỉnh</a></li><li><a data-to="s7-vidu" href="#">Ví dụ đời thường: nấu một bữa cơm</a></li></ul>
   </div>
   </div>
-</section>
-
-<!-- ===================== 7. BÀI TẬP CUỐI ===================== -->
-<section class="slide pp" data-s="8">
-  <span class="tag">8 · BÀI TẬP CUỐI</span>
-  <div class="opener">
-    <div>
-      <div class="secno"><span class="num">08</span><span class="of">PHẦN 8 / 8</span></div>
-      <h2>Bài tập cuối</h2>
-      <p class="sub">Bạn làm bài tập trước, rồi xem cách tôi xử lý.</p>
-    </div>
-    <div class="hero" aria-hidden="true"><span class="ring"></span><span class="b b1">🎯</span><span class="b b2">📝</span><span class="b b3">🚀</span></div>
-  </div>
-</section>
-
-<section class="slide pp prac" data-s="8" id="s8-de">
-  <span class="tag">8 · BÀI TẬP</span>
-  <span class="practice">✋ ĐẾN LƯỢT BẠN</span>
-  <div class="opener">
-    <div>
-      <h2>Bài tập</h2>
-      <p class="sub" style="font-size:30px;line-height:1.35">Bạn muốn dùng AI để học và làm việc hiệu quả hơn, mà không bị phụ thuộc.<br><b>Hãy nhờ AI giúp bạn.</b></p>
-    </div>
-    <div class="hero" aria-hidden="true"><span class="ring"></span><span class="b b1">✋</span><span class="b b2">🤖</span><span class="b b3">💡</span></div>
-  </div>
-</section>
-
-<section class="slide pp" data-s="8" id="s8-quytrinh">
-  <span class="tag">8 · CÁCH TÔI XỬ LÝ</span>
-  <h2 style="font-size:42px;margin-bottom:8px">Cách tôi xử lý bài tập</h2>
-  <ol class="wf">
-    <li><span class="num sm">1</span><div><b>Làm rõ yêu cầu</b><span class="g">Học cái gì? Làm việc gì? Để làm gì?</span></div></li>
-    <li><span class="num sm">2</span><div><b>Chưa rõ → chat với AI để brainstorm</b><span class="g">Nhờ AI hỏi ngược: "bạn đang vướng ở đâu?"</span></div></li>
-    <li><span class="num sm">3</span><div><b>Xác định kết quả mong muốn</b><span class="g">1 quy trình ngắn: AI gợi ý, tôi tự quyết.</span></div></li>
-    <li><span class="num sm">4</span><div><b>Lập plan</b><span class="g">Todo: viết hướng dẫn → thử → chỉnh.</span></div></li>
-    <li><span class="num sm">5</span><div><b>Thực hiện</b><span class="g">Viết prompt C-T-R, nhờ AI soạn.</span></div></li>
-    <li><span class="num sm">6</span><div><b>Verify</b><span class="g">Có đúng mong muốn không?</span></div></li>
-    <li><span class="num sm goal">7</span><div><b>Check, test trước khi tin</b><span class="g">Thử 1 việc thật rồi mới dùng.</span></div></li>
-  </ol>
 </section>
 
 <section class="slide pp" data-s="0">
@@ -1010,7 +1024,7 @@ Thiếu thông tin thì hỏi lại, không tự bịa.</div>
 
   document.getElementById('prev').onclick = function () { show(cur - 1); };
   document.getElementById('next').onclick = function () { show(cur + 1); };
-  // Bấm "x / 37" → gõ số + Enter để nhảy tới slide đó (Esc hoặc bấm ra ngoài để thôi)
+  // Bấm "x / N" → gõ số + Enter để nhảy tới slide đó (Esc hoặc bấm ra ngoài để thôi)
   var go = document.getElementById('goto');
   function closeGo() { go.hidden = true; go.classList.remove('bad'); count.hidden = false; }
   count.onclick = function () {
@@ -1074,7 +1088,7 @@ Thiếu thông tin thì hỏi lại, không tự bịa.</div>
     b.textContent = on ? '👇 Ẩn ví dụ' : '👆 Bấm xem ví dụ';
   });
 
-  // In PDF: mở hết ô bấm để mở; slide dài thì thu nhỏ cho vừa 1 trang (giữ 36 trang)
+  // In PDF: mở hết ô bấm để mở; slide dài thì thu nhỏ cho vừa 1 trang (giữ nguyên số trang)
   window.addEventListener('beforeprint', function () {
     document.body.classList.add('pmode');
     slides.forEach(function (s) {
