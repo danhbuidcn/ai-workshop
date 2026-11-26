@@ -22,6 +22,8 @@ Cách mới: Chrome THƯỜNG (không cờ automation) tự mở riêng, Playwri
 - Worker nối vào `http://127.0.0.1:9222`, mở chat "Bổ sung nội dung workshop AI", chat theo 8 câu hỏi. Không tự launch Chrome, không đóng cửa sổ của owner.
 - Vẫn bị Cloudflare chặn: dừng, báo owner chọn cách tự chat.
 
+**Ràng buộc owner thêm (2026-11-26):** buổi chia sẻ chỉ gói trong 1 giờ; học viên không rành công nghệ (non-tech). Khi hỏi ChatGPT và viết `proposals.md`: đề xuất phải vừa 1 giờ (ghi thời lượng từng phần, tổng ≤ 60 phút), dùng từ đời thường, không thuật ngữ khó, cắt bớt nội dung nếu thừa. Đề xuất nào làm tăng thời lượng phải nói rõ bỏ phần nào để bù.
+
 ## Handoff (2026-11-26, lần resume 6)
 - Mở lại `~/.cache/pw-chatgpt`: chatgpt.com hiện trang Cloudflare "Verify you are human" (ô tích), chưa tới trang chat, chưa thấy ô nhập/thanh bên. Worker không vượt kiểm tra này. Chờ owner tích ô: cửa sổ bị đóng giữa chừng (Playwright báo "browser has been closed"), chưa tới 10 phút. Không còn tiến trình chạy; profile giữ lại.
 - Cần owner: chạy lại worker, rồi tích ô Cloudflare trong cửa sổ hiện ra (và đăng nhập nếu cần), KHÔNG đóng cửa sổ. Hoặc chat tay theo 8 câu hỏi dưới, dán vào `chatgpt-follow-up.md`. Làm tiếp từ bước 2.
