@@ -1,6 +1,7 @@
 # wip 2026-11-26
 | File | Trạng thái |
 |---|---|
+| [8_proposals-trim-and-fix](8_proposals-trim-and-fix.md) | 🔄 worker |
 | [7_proposals-sections-2-8](7_proposals-sections-2-8.md) | ⏸ xong, đã merge vào main, chờ owner review proposals.md |
 | [6_proposals-content](6_proposals-content.md) | ⏸ xong, đã merge vào main, chờ owner review proposals.md |
 | [5_proposals-60min](5_proposals-60min.md) | 📝 chờ owner ok |
