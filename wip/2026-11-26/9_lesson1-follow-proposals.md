@@ -22,15 +22,15 @@ Owner (2026-11-26): "sửa lại lession_1" — sửa thẳng `lesson_1/` theo n
 ## Plan
 - [x] Sửa `proposals.md`: mục 3 giữ dòng ví dụ; mục 8 tách 5 nguyên tắc thành 5 dòng (các mục khác không đổi); commit riêng
 - [x] Ghi `git rev-parse HEAD` hiện tại (bản cũ) vào Kết quả; đọc `lesson_1/index.html`, README, outline; lập bảng slide cũ → giữ / sửa / gộp / bỏ / mới ngay trong Kết quả
-- [ ] Sửa slide "Bản đồ buổi học" theo 8 mục
-- [ ] Mục 1 và mục 2: sửa/bỏ/gộp slide theo Context
-- [ ] Mục 3: slide 5 ngón tay bằng tiếng Việt; rút các slide giải thích dư
-- [ ] Mục 4 và mục 5: Prompt Engineering, Context Engineering theo Context
-- [ ] Mục 6: đổi số/tag, giữ nguyên nội dung slide Demo Gemini
-- [ ] Mục 7: tạo slide 6 bước; mục 8: slide Tổng kết; bỏ slide Bài tập cuối/thực hành riêng
-- [ ] Đồng bộ README và outline; đánh số lại slide, mục lục, `data-s`, tag
-- [ ] Mở thử trên trình duyệt: duyệt từng slide, không lỗi JS, không tràn chữ, nút/link chạy; chụp ảnh slide chính vào `wip/2026-11-26/img/`
-- [ ] Ghi Kết quả: số slide trước/sau, danh sách slide bỏ/gộp/mới, chỗ cần owner xem kĩ; thêm dòng index
+- [x] Sửa slide "Bản đồ buổi học" theo 8 mục
+- [x] Mục 1 và mục 2: sửa/bỏ/gộp slide theo Context
+- [x] Mục 3: slide 5 ngón tay bằng tiếng Việt; rút các slide giải thích dư
+- [x] Mục 4 và mục 5: Prompt Engineering, Context Engineering theo Context
+- [x] Mục 6: đổi số/tag, giữ nguyên nội dung slide Demo Gemini
+- [x] Mục 7: tạo slide 6 bước; mục 8: slide Tổng kết; bỏ slide Bài tập cuối/thực hành riêng
+- [x] Đồng bộ README và outline; đánh số lại slide, mục lục, `data-s`, tag
+- [x] Mở thử trên trình duyệt: duyệt từng slide, không lỗi JS, không tràn chữ, nút/link chạy; chụp ảnh slide chính vào `wip/2026-11-26/img/`
+- [x] Ghi Kết quả: số slide trước/sau, danh sách slide bỏ/gộp/mới, chỗ cần owner xem kĩ; thêm dòng index
 ## Kết quả
 ### Tiến độ
 - 2026-11-26: proposals.md đã sửa (commit d5a1682): mục 3 vốn đã có dòng ví dụ, mục 8 tách 5 dòng.
@@ -58,3 +58,26 @@ Owner (2026-11-26): "sửa lại lession_1" — sửa thẳng `lesson_1/` theo n
 | 33 Tổng kết | sửa: 7 ô mục, đủ 5 nguyên tắc, 4 năng lực, 6 bước |
 | 34–37 Bài tập cuối | bỏ |
 | 38 Cảm ơn | giữ |
+## Kết quả
+Xong. Slide: 38 → 41 (mục 1–7 mỗi mục mở bằng 1 slide chuyển phần, mục 8 là 1 slide Tổng kết, thêm slide Cảm ơn). Lịch 60 phút: xem [README](../../lesson_1/README.md). Ảnh chụp slide chính: [img/](img/) (`lesson1-new-s*.png`). Mở bằng Chrome headless từng slide 1–41: không lỗi JS, mọi link trong Tổng kết trỏ đúng slide.
+
+Commit: `d5a1682` (proposals), `30b346e` (bảng slide), rồi commit slide `Rewrite lesson_1 slides…` và `Update lesson_1 README and outline…`.
+
+### Slide bỏ / gộp / mới (xem bảng ở trên)
+- Bỏ: "2 loại AI", opener "Bản đồ AI", 5 slide giải thích từng nguyên tắc, 4 slide Bài tập cuối.
+- Gộp: "4 cái tên hay gặp" → "Công cụ phổ biến" (mục 2); "Gmail lọc thư rác, gợi ý video" → slide "AI là gì".
+- Mới: mục 1 "Vì sao quan trọng khi làm việc với AI"; mục 2 "AI gồm những gì", "ChatGPT, Gemini là ứng dụng"; mục 4 ví dụ xấu / ví dụ tốt / sửa từng bước; mục 5 (5 slide); mục 7 (3 slide); Tổng kết viết lại.
+- Mục 6 (Gemini): giữ nguyên 7 slide, đổi số mục.
+
+### Quyết định tôi tự làm (owner nên xem)
+- Mục 1 slide mới: proposals chỉ có tiêu đề, nên tôi viết 3 ý (AI nói trôi chảy · có thể sai · bạn chịu trách nhiệm).
+- Mục 4 "sửa từng bước": ví dụ nhận xét ("Giọng thân thiện hơn, rút còn 40 chữ, thêm dòng nhắc mang sổ liên lạc") do tôi viết.
+- Mục 5: câu AI dịch ("Tôi sẽ không tha cho bạn." / "Bản cung sẽ không tha cho ngươi!") là minh hoạ; đáp án câu hỏi lớp (không dùng "bản cung", xưng "thần thiếp") do tôi thêm sau nút "Bấm xem đáp án".
+- Mục 7: ví dụ đời thường cho 6 bước đặt ở slide thứ hai (cards), sơ đồ dọc ở slide thứ nhất.
+- Tổng kết: 7 ô (mục 1–7), bấm ô hiện ý; 5 nguyên tắc 5 dòng riêng.
+- Màu mục theo số mục (CSS `data-s`) giữ nguyên bảng màu cũ.
+
+### Còn lại / lưu ý
+- Khung đen (prompt) ở mục 5 chữ 15px (còn ≥ 12px nhưng nhỏ); chưa tăng được vì CSS cũ.
+- File ảnh `wip/2026-11-26/img/` chỉ 7 slide chính, không chụp hết 41.
+- Không sửa `wip/index.md` (theo quy định); dòng index trong [index.md](index.md) của ngày: coordinator cập nhật.
