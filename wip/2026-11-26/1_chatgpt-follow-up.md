@@ -12,6 +12,9 @@ Cách copy profile đã thử, mất đăng nhập. Owner chọn: đăng nhập 
 
 **Cập nhật owner:** đã đăng nhập xong. Chat cần chat tiếp là chat có tên "Bổ sung nội dung workshop AI" (tìm trong thanh bên lịch sử), không tạo chat mới.
 
+## Handoff (2026-11-26, lần resume 5)
+- Đã mở cửa sổ Playwright headed (`channel=chrome`, `~/.cache/pw-chatgpt`, quyền 700) vào chatgpt.com, chờ 10 phút: chưa đăng nhập (TIMEOUT). Đã đóng cửa sổ, không còn tiến trình chạy. Thư mục `~/.cache/pw-chatgpt` giữ lại.
+- Cần owner: có mặt trước máy lúc worker chạy để đăng nhập trong cửa sổ hiện ra (hoặc chat tay theo 8 câu hỏi dưới, dán vào `chatgpt-follow-up.md`). Rồi chạy lại worker, làm từ bước 2.
 ## Handoff (2026-11-26, lần resume 4)
 - Đã copy `Profile 6` (bỏ cache) + `Local State` sang `~/.cache/pw-vanthuong`, mở bằng Playwright `channel=chrome`. ChatGPT hiện trang chưa đăng nhập ("Đăng nhập / Đăng ký miễn phí"): bản copy mất đăng nhập (cookie không giải mã được ngoài profile gốc). Theo quy định owner: dừng, báo owner. Đã xoá bản copy và file tạm.
 - Cần owner chọn: (b) tự chat bằng tay theo danh sách câu hỏi dưới, dán vào `chatgpt-follow-up.md`; hoặc (c) cho phép mở cửa sổ Playwright riêng để owner tự đăng nhập (mật khẩu/2FA), worker chạy lại.
