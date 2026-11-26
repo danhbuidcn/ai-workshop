@@ -20,8 +20,8 @@ Owner (2026-11-26): "sửa lại lession_1" — sửa thẳng `lesson_1/` theo n
 - Slide nào bị bỏ hoặc gộp phải liệt kê rõ trong Kết quả để owner kiểm tra.
 - Plan [4_slide10-ai-explain.md](4_slide10-ai-explain.md) và [2_lesson1-new-1h.md](2_lesson1-new-1h.md) thay bằng plan này (không chạy riêng).
 ## Plan
-- [ ] Sửa `proposals.md`: mục 3 giữ dòng ví dụ; mục 8 tách 5 nguyên tắc thành 5 dòng (các mục khác không đổi); commit riêng
-- [ ] Ghi `git rev-parse HEAD` hiện tại (bản cũ) vào Kết quả; đọc `lesson_1/index.html`, README, outline; lập bảng slide cũ → giữ / sửa / gộp / bỏ / mới ngay trong Kết quả
+- [x] Sửa `proposals.md`: mục 3 giữ dòng ví dụ; mục 8 tách 5 nguyên tắc thành 5 dòng (các mục khác không đổi); commit riêng
+- [x] Ghi `git rev-parse HEAD` hiện tại (bản cũ) vào Kết quả; đọc `lesson_1/index.html`, README, outline; lập bảng slide cũ → giữ / sửa / gộp / bỏ / mới ngay trong Kết quả
 - [ ] Sửa slide "Bản đồ buổi học" theo 8 mục
 - [ ] Mục 1 và mục 2: sửa/bỏ/gộp slide theo Context
 - [ ] Mục 3: slide 5 ngón tay bằng tiếng Việt; rút các slide giải thích dư
@@ -32,3 +32,29 @@ Owner (2026-11-26): "sửa lại lession_1" — sửa thẳng `lesson_1/` theo n
 - [ ] Mở thử trên trình duyệt: duyệt từng slide, không lỗi JS, không tràn chữ, nút/link chạy; chụp ảnh slide chính vào `wip/2026-11-26/img/`
 - [ ] Ghi Kết quả: số slide trước/sau, danh sách slide bỏ/gộp/mới, chỗ cần owner xem kĩ; thêm dòng index
 ## Kết quả
+### Tiến độ
+- 2026-11-26: proposals.md đã sửa (commit d5a1682): mục 3 vốn đã có dòng ví dụ, mục 8 tách 5 dòng.
+- Bản cũ để so/khôi phục: commit `67f1bb62f423cca383d221c0b4149ffbeee03ca4` (lesson_1 = 38 slide; README ghi 37, chưa tính slide Cảm ơn).
+### Bảng slide cũ → mới
+| Slide cũ | Việc |
+|---|---|
+| 1 Tiêu đề, 2 Học xong được gì | giữ |
+| 3 Bản đồ buổi học | sửa: 8 mục mới |
+| 4–8 Mục 1 (opener, phản biện, 3 cấp độ, tại sao, cái tôi phi lý) | giữ |
+| (mới) Mục 1: "Vì sao quan trọng khi dùng AI" | mới |
+| 9 Opener AI là gì | sửa nhẹ |
+| 10 AI là gì (4 thẻ AI/LLM/Model/ChatGPT) | viết lại: 3 slide mới "AI là gì", "AI gồm những gì", "ChatGPT, Gemini là gì" |
+| (mới) Công cụ phổ biến | mới, lấy ý slide "4 cái tên" |
+| 11 Vì đoán nên có thể sai | sửa: thêm chốt |
+| 12 2 loại AI | bỏ (ý "gợi ý video, lọc thư rác" gộp vào slide "AI là gì") |
+| 13–14 Bản đồ AI (opener + 4 cái tên) | bỏ opener, slide 4 tên gộp vào "Công cụ phổ biến" |
+| 15 Opener 5 nguyên tắc, 16 5 ngón tay | giữ opener (số mục 3); 5 ngón tay: chữ Việt |
+| 17–21 5 slide giải thích từng nguyên tắc | bỏ (proposals không có ý này) |
+| 22 Ví dụ cùng 1 việc, 2 cách hỏi | giữ (owner chốt) |
+| 23 Opener Cách giao việc, 24 C-T-R, 25 4 năng lực | thành mục 4 Prompt Engineering: sửa C-T-R, 4 năng lực tiếng Việt; thêm ví dụ xấu, ví dụ tốt, sửa từng bước |
+| (mới) Mục 5 Context Engineering | 5 slide mới |
+| 26–32 Gemini (7 slide) | giữ nguyên nội dung, đổi số mục |
+| (mới) Mục 7 | opener + sơ đồ 6 bước + ví dụ đời thường |
+| 33 Tổng kết | sửa: 7 ô mục, đủ 5 nguyên tắc, 4 năng lực, 6 bước |
+| 34–37 Bài tập cuối | bỏ |
+| 38 Cảm ơn | giữ |
