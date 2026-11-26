@@ -2,6 +2,14 @@
 ## Owner duyệt (2026-11-26)
 Owner cho phép: copy `Profile 6` ("Văn Thượng") từ `~/.config/google-chrome` sang một thư mục riêng ngoài repo (ví dụ `~/.cache/pw-vanthuong`, quyền 700), rồi mở bản copy bằng Playwright (Chrome thật, `channel=chrome`, dùng `--user-data-dir` riêng, không phải thư mục mặc định). Chỉ để chat với ChatGPT. Không đưa bản copy vào repo/git, không ghi cookie ra log. Xong việc thì xoá bản copy. Nếu bản copy mất đăng nhập: dừng, báo owner.
 
+## Owner duyệt lần 2 (2026-11-26)
+Cách copy profile đã thử, mất đăng nhập. Owner chọn: đăng nhập một lần trong profile riêng của Playwright.
+- Mở cửa sổ có giao diện (headed) bằng Playwright, Chrome thật (`channel=chrome`), `--user-data-dir=~/.cache/pw-chatgpt` (quyền 700, ngoài repo, KHÔNG xoá khi xong để dùng lại), vào https://chatgpt.com/ .
+- Giữ cửa sổ mở, kiểm tra mỗi vài giây xem đã đăng nhập chưa (tối đa 10 phút). Owner tự gõ tài khoản/mật khẩu/mã 2FA. Worker không đọc, không ghi lại, không đoán mật khẩu.
+- Đăng nhập xong thì làm tiếp từ bước 2: chat theo danh sách 8 câu hỏi.
+- Quá 10 phút chưa đăng nhập: đóng cửa sổ, dừng, báo owner.
+- Không dùng profile Chrome của owner.
+
 ## Handoff (2026-11-26, lần resume 4)
 - Đã copy `Profile 6` (bỏ cache) + `Local State` sang `~/.cache/pw-vanthuong`, mở bằng Playwright `channel=chrome`. ChatGPT hiện trang chưa đăng nhập ("Đăng nhập / Đăng ký miễn phí"): bản copy mất đăng nhập (cookie không giải mã được ngoài profile gốc). Theo quy định owner: dừng, báo owner. Đã xoá bản copy và file tạm.
 - Cần owner chọn: (b) tự chat bằng tay theo danh sách câu hỏi dưới, dán vào `chatgpt-follow-up.md`; hoặc (c) cho phép mở cửa sổ Playwright riêng để owner tự đăng nhập (mật khẩu/2FA), worker chạy lại.
