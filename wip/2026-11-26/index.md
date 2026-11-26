@@ -1,6 +1,7 @@
 # wip 2026-11-26
 | File | Trạng thái |
 |---|---|
+| [7_proposals-sections-2-8](7_proposals-sections-2-8.md) | 🔄 worker |
 | [6_proposals-content](6_proposals-content.md) | ⏸ xong, đã merge vào main, chờ owner review proposals.md |
 | [5_proposals-60min](5_proposals-60min.md) | 📝 chờ owner ok |
 | [4_slide10-ai-explain](4_slide10-ai-explain.md) | 📝 chờ owner ok (cần chốt: sửa lesson_1 hay lesson_1_new) |
