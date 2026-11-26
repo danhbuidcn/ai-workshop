@@ -1,8 +1,8 @@
-# 1. Tư duy phản biện (4 phút)
+# 1. Tư duy phản biện (6 phút)
 
 Slide 4: chuyển phần (PHẦN 01 / 8).
 
-Slide 5–8: phản biện khác tư duy phản biện (có link video) · 3 cấp độ tư duy · tại sao cần tư duy phản biện · vượt qua "cái tôi phi lý". Mọi slide chỉ có chữ.
+Slide 5–9: phản biện khác tư duy phản biện (có link video) · 3 cấp độ tư duy · tại sao cần tư duy phản biện · vượt qua "cái tôi phi lý" · vì sao quan trọng khi làm việc với AI.
 
 ## Mục tiêu
 Học viên phân biệt được phản biện và tư duy phản biện, biết mình đang ở cấp nào, và tin vì có bằng chứng.
@@ -27,3 +27,9 @@ Học viên phân biệt được phản biện và tư duy phản biện, biế
 - Lấy mình làm trung tâm: "đúng vì là ý mình". Ví dụ (bấm mới hiện): bị góp ý bài sai, cho là người ta soi mói.
 - Lấy xã hội làm trung tâm: "đúng vì ai cũng nghĩ vậy". Ví dụ (bấm mới hiện): hủ tục tảo hôn, "cả làng đều làm vậy".
 - Câu chốt: tin vì có bằng chứng.
+
+## Slide 9: Vì sao quan trọng khi làm việc với AI
+- AI nói rất trôi chảy, câu nào cũng nghe chắc chắn, nên dễ tin ngay.
+- AI có thể sai và không tự biết mình sai. Người kiểm tra là bạn.
+- Dùng kết quả của AI thì hậu quả là của bạn.
+- Câu chốt: tin kết quả của AI vì có bằng chứng, không vì nó nghe hay.

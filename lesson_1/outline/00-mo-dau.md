@@ -1,51 +1,46 @@
 # 0. Mở đầu (3 phút)
 
-Slide 1–3. Buổi học 1 giờ, 37 slide. Slide không ghi số phút, không ghi "lớp 5": số phút và lời nói chỉ ở `outline/`.
+Slide 1–3. Buổi học 60 phút, 41 slide, 8 mục. Nội dung gốc: [proposals.md](../../wip/2026-11-26/proposals.md). Slide không ghi số phút: số phút và lời nói chỉ ở `outline/`.
 
 ## Mục tiêu
-Mục tiêu của khoá: cho học viên tư duy làm việc với AI (tư duy phản biện: không tin ngay, luôn kiểm tra). Học viên biết hôm nay học gì, học xong làm được gì.
+Cho học viên tư duy làm việc với AI (tư duy phản biện: không tin ngay, luôn kiểm tra). Học viên biết hôm nay học gì, học xong làm được gì.
 
 ## Slide 2: Học xong được gì
 - 3 ý: hiểu vì sao AI có lúc sai · giao việc rõ ràng cho AI · kiểm tra trước khi dùng kết quả.
 - Câu chốt: mục tiêu là tư duy phản biện khi làm việc với AI.
 
-## Slide 3: Bản đồ buổi học
-- Mỗi phần mở đầu bằng 1 slide chuyển phần có số 01–08 khớp bản đồ này (slide 4, 9, 13, 15, 23, 26, 34); phần 07 mở bằng slide tổng kết.
-- Tư duy phản biện + kỹ năng mềm đi xuyên bài: nguyên tắc 5, slide "4 năng lực", bài tập cuối, tổng kết, chia sẻ nhóm.
-
-## Lời nói (lớp 5)
-- "Hôm nay mình không học máy tính. Mình học cách **giao việc** cho một trợ lý rất giỏi nhưng chưa biết gì về mình."
-- "Học xong, mỗi người mang về 1 đoạn hướng dẫn riêng để AI trả lời đúng kiểu mình muốn."
-
-## Hình khối
-- 1 hình: người (🙋) → mũi tên → trợ lý (🤖) → mũi tên → kết quả (📄).
-- Bản đồ buổi học (slide 3): mục lục 8 phần, số 01–08 trong vòng tròn, mỗi phần 1 tên + 1 dòng mô tả (không ghi số phút).
-
-| Ô | Biểu tượng | Tên |
+## Slide 3: Bản đồ buổi học (8 mục)
+| Mục | Tên | Mô tả ngắn |
 |---|---|---|
-| 1 | 🧐 | Tư duy phản biện |
-| 2 | 🧠 | AI là gì |
-| 3 | 🗺️ | Bản đồ AI |
-| 4 | ✋ | 5 nguyên tắc |
-| 5 | ✍️ | Cách giao việc (prompt) |
-| 6 | 📁 | Dùng Gemini miễn phí |
-| 7 | 📌 | Tổng kết |
-| 8 | 🎯 | Bài tập cuối |
+| 1 | 🧐 Tư duy phản biện | Tin vì có bằng chứng |
+| 2 | 🧠 AI là gì | Máy đoán chữ, vì sao có lúc sai |
+| 3 | ✋ 5 nguyên tắc | 5 ngón tay khi làm việc với AI |
+| 4 | ✍️ Prompt Engineering | Công thức C-T-R, 4 năng lực |
+| 5 | 📚 Context Engineering | Cho AI đủ bối cảnh |
+| 6 | 📁 Demo: Gemini miễn phí | Làm thật: gửi thư cho 3 học viên |
+| 7 | 🧭 Giải quyết vấn đề bằng AI | 6 bước từ yêu cầu đến kết quả |
+| 8 | 📌 Tổng kết | Cả buổi trong 1 trang |
 
-## Luật chơi (cuối slide 3)
+Mục 1–7 mở bằng 1 slide chuyển phần (số 01–07). Mục 8 là 1 slide tổng kết.
+
+## Lời nói
+- "Hôm nay mình không học máy tính. Mình học cách **giao việc** cho một trợ lý rất giỏi nhưng chưa biết gì về mình."
+
+## Luật chơi
 - Mở sẵn ChatGPT hoặc Gemini (bản free) trên máy.
 - Hỏi bất cứ lúc nào. Không có câu hỏi ngớ ngẩn.
-- Phần 6 làm thật trên Gemini; phần 8 có bài thực hành.
+- Mục 6 người dẫn làm thật trên Gemini. Buổi này không có bài thực hành riêng.
 
-## Thời gian (khoảng 51 phút)
-| Phần | Slide | Phút | Trong đó thực hành |
-|---|---|---|---|
-| 0. Mở đầu | 1–3 | 3 | – |
-| 1. Tư duy phản biện | 4–8 | 4 | – |
-| 2. AI là gì | 9–12 | 6 | – |
-| 3. Bản đồ AI | 13–14 | 3 | – |
-| 4. 5 nguyên tắc | 15–22 | 8 | – |
-| 5. Cách giao việc | 23–25 | 6 | – |
-| 6. Gemini miễn phí | 26–32 | 10 | 6 |
-| 7. Tổng kết | 33 | 2 | – |
-| 8. Bài tập cuối | 34–37 | 11 | 9 |
+## Thời gian (60 phút)
+| Mục | Slide | Phút |
+|---|---|---|
+| 0. Mở đầu | 1–3 | 3 |
+| 1. Tư duy phản biện | 4–9 | 6 |
+| 2. AI là gì | 10–15 | 8 |
+| 3. 5 nguyên tắc | 16–18 | 6 |
+| 4. Prompt Engineering | 19–24 | 9 |
+| 5. Context Engineering | 25–29 | 6 |
+| 6. Demo Gemini miễn phí | 30–36 | 12 |
+| 7. Giải quyết vấn đề bằng AI | 37–39 | 6 |
+| 8. Tổng kết | 40 | 3 |
+| Cảm ơn | 41 | 1 |
