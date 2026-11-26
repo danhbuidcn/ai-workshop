@@ -60,7 +60,7 @@ Owner (2026-11-26): Đã đóng Chrome. Chat tiếp với ChatGPT (tài khoản 
 - Quyền sửa: sửa được lỗi nhỏ rõ ràng (chính tả, chữ thừa). Mọi thay đổi slide lớn, lộ trình (thứ tự/số phần/thời lượng), format buổi học: KHÔNG sửa, chỉ ghi đề xuất vào file để owner duyệt.
 ## Plan
 - [x] Đọc `chatgpt-summary.md` và `chatgpt-share.md`; lập danh sách câu hỏi cần ChatGPT làm rõ (mục 1–9 chưa làm, slide 12 "2 loại AI", buổi 2–3, lộ trình tổng, format)
-- [ ] Mở Playwright với profile "Văn Thượng", chat tiếp với ChatGPT từng câu hỏi; gửi nguyên tắc slide của owner; lưu hỏi/đáp vào `wip/2026-11-26/chatgpt-follow-up.md`
+- [x] (xong: nối Chrome của owner qua CDP 9222, hỏi đủ 8 câu, đã lưu [chatgpt-follow-up.md](chatgpt-follow-up.md)) Mở Playwright với profile "Văn Thượng", chat tiếp với ChatGPT từng câu hỏi; gửi nguyên tắc slide của owner; lưu hỏi/đáp vào `wip/2026-11-26/chatgpt-follow-up.md`
 - [ ] Viết `wip/2026-11-26/proposals.md` cho owner duyệt, mỗi đề xuất 1 mục: slide nào / lộ trình / format nào, sửa gì, vì sao, trước-sau ngắn. Có checkbox duyệt cho từng mục
 - [ ] Chỉ sửa trực tiếp lỗi nhỏ rõ ràng; ghi lại đã sửa gì
 - [ ] Ghi kết quả ở mục Kết quả; thêm dòng vào `wip/2026-11-26/index.md`
