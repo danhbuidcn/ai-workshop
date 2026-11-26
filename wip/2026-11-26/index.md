@@ -1,7 +1,7 @@
 # wip 2026-11-26
 | File | Trạng thái |
 |---|---|
-| [9_lesson1-follow-proposals](9_lesson1-follow-proposals.md) | 🔄 worker |
+| [9_lesson1-follow-proposals](9_lesson1-follow-proposals.md) | ⏸ xong, đã merge vào main, chờ owner xem slide + push |
 | [8_proposals-trim-and-fix](8_proposals-trim-and-fix.md) | ⏸ xong, chờ owner review proposals.md |
 | [7_proposals-sections-2-8](7_proposals-sections-2-8.md) | ⏸ xong, đã merge vào main, chờ owner review proposals.md |
 | [6_proposals-content](6_proposals-content.md) | ⏸ xong, đã merge vào main, chờ owner review proposals.md |
