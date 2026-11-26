@@ -59,7 +59,12 @@
 # Tổng kết
 - Tư duy phản biện: tin vì có bằng chứng, luôn kiểm tra kết quả của AI
 - AI là gì: máy đoán chữ giỏi, nhưng có thể sai
-- 5 nguyên tắc: nói bối cảnh cho AI; câu trả lời đầu là bản nháp; tài liệu và cách làm việc là hai thứ khác nhau; việc lặp lại giao AI, việc cần phán đoán bạn giữ; thử trước khi tin, tin rồi vẫn kiểm tra
+- 5 nguyên tắc:
+  - Nói bối cảnh cho AI: bối cảnh công việc chỉ bạn biết
+  - Câu trả lời đầu là bản nháp
+  - Tài liệu và cách làm việc là hai thứ khác nhau
+  - Việc lặp lại giao AI, việc cần phán đoán bạn giữ
+  - Thử trước khi tin, tin rồi vẫn kiểm tra
 - Prompt: công thức C-T-R và 4 năng lực
 - Context: cho AI đủ bối cảnh thì kết quả tốt hơn
 - Giải quyết vấn đề: 6 bước từ nhận yêu cầu đến điều chỉnh
